@@ -17,7 +17,7 @@ export function SiteFooter({ showPoweredBy }: { showPoweredBy: boolean }) {
         <span>
           {t('common.powered_by')} {PROJECT_NAME}
         </span>
-        <EvoBadge className="px-1.5 py-0 text-[9px]" />
+        <EvoBadge />
       </a>
     </footer>
   )

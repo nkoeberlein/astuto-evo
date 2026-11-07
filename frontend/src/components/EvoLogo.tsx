@@ -10,36 +10,18 @@ export function EvoLogo({ className }: { className?: string }) {
       className={cn('size-8 shrink-0', className)}
       aria-hidden="true"
     >
-      <defs>
-        <linearGradient id="evo-bg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#FFF7ED" />
-          <stop offset="100%" stopColor="#FFEDD5" />
-        </linearGradient>
-        <linearGradient
-          id="evo-amber"
-          x1="32"
-          y1="20"
-          x2="224"
-          y2="236"
-          gradientUnits="userSpaceOnUse"
-        >
-          <stop offset="0%" stopColor="#FB923C" />
-          <stop offset="50%" stopColor="#F97316" />
-          <stop offset="100%" stopColor="#EA580C" />
-        </linearGradient>
-      </defs>
       <rect
         x="12"
         y="12"
         width="232"
         height="232"
         rx="56"
-        fill="url(#evo-bg)"
-        stroke="url(#evo-amber)"
+        fill="#FFF7ED"
+        stroke="#F97316"
         strokeWidth="8"
       />
-      <polygon points="44,34 104,68 62,102" fill="url(#evo-amber)" />
-      <polygon points="212,34 152,68 194,102" fill="url(#evo-amber)" />
+      <polygon points="44,34 104,68 62,102" fill="#F97316" />
+      <polygon points="212,34 152,68 194,102" fill="#F97316" />
       <path
         d="M 40 90 C 36 62, 38 38, 42 26 C 64 38, 86 52, 104 60 C 120 56, 136 56, 152 60 C 170 52, 192 38, 214 26 C 218 38, 220 62, 216 90"
         stroke="#0F172A"
@@ -67,7 +49,7 @@ export function EvoLogo({ className }: { className?: string }) {
         strokeLinecap="round"
       />
       <polygon points="96,116 110,130 96,144 82,130" fill="#0F172A" />
-      <polygon points="160,116 174,130 160,144 146,130" fill="url(#evo-amber)" />
+      <polygon points="160,116 174,130 160,144 146,130" fill="#F97316" />
       <line
         x1="118"
         y1="204"
@@ -83,12 +65,7 @@ export function EvoLogo({ className }: { className?: string }) {
 
 export function EvoBadge({ className }: { className?: string }) {
   return (
-    <span
-      className={cn(
-        'inline-flex items-center rounded-full bg-linear-to-r from-orange-500 to-amber-600 px-2 py-0.5 text-[10px] font-extrabold tracking-wider text-white uppercase shadow-xs',
-        className,
-      )}
-    >
+    <span className={cn('text-xs font-medium text-muted-foreground', className)}>
       {PROJECT_SHORT_NAME}
     </span>
   )
