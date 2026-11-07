@@ -82,15 +82,11 @@ function RoadmapCard(props: {
         to="/posts/$postSlug"
         params={{ postSlug: post.slug }}
         {...newTab}
-        className="block space-y-2 rounded-lg border bg-card p-3 text-sm shadow-2xs transition-all hover:border-primary/40 hover:shadow-md focus-visible:outline-2 focus-visible:outline-ring"
+        className="block space-y-2 rounded-lg border bg-card p-3 text-sm transition-colors hover:border-primary/40 hover:bg-accent/40 focus-visible:outline-2 focus-visible:outline-ring"
       >
         <span className="line-clamp-3 font-medium">{post.title}</span>
         <span className="flex items-center gap-3 text-xs text-muted-foreground">
-          {props.boardName && (
-            <span className="min-w-0 flex-1 truncate uppercase tracking-wide">
-              {props.boardName}
-            </span>
-          )}
+          {props.boardName && <span className="min-w-0 flex-1 truncate">{props.boardName}</span>}
           <span className="ms-auto flex items-center gap-3">
             {props.showVoteCount && (
               <span

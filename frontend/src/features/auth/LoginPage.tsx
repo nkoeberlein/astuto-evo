@@ -64,7 +64,7 @@ export function LoginPage({
   return (
     <div className="mx-auto w-full max-w-md py-8">
       <div className="rounded-xl border border-border/80 bg-card p-6 shadow-xs sm:p-8">
-        <h1 className="mb-6 text-center text-2xl font-bold tracking-tight">
+        <h1 className="mb-6 text-center text-2xl font-semibold tracking-tight">
           {t('common.forms.auth.log_in')}
         </h1>
 
@@ -200,7 +200,7 @@ function TwoFactorStep(props: { onSignedIn: () => void; onRestart: () => void })
   return (
     <div className="mx-auto w-full max-w-md py-8">
       <div className="rounded-xl border border-border/80 bg-card p-6 shadow-xs sm:p-8">
-        <h1 className="mb-2 text-center text-2xl font-bold tracking-tight">
+        <h1 className="mb-2 text-center text-2xl font-semibold tracking-tight">
           {t('two_factor.login_title')}
         </h1>
         <p className="mb-6 text-center text-sm text-muted-foreground">

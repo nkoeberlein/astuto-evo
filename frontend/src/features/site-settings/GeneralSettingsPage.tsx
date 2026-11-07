@@ -311,7 +311,7 @@ function GeneralForm(props: {
       </SettingsSection>
 
       {/* Stays in view while scrolling through the sections */}
-      <div className="sticky bottom-0 -mx-1 flex flex-wrap items-center gap-3 border-t bg-background/90 px-1 py-3 backdrop-blur">
+      <div className="sticky bottom-0 -mx-1 flex flex-wrap items-center gap-3 border-t bg-background px-1 py-3">
         <Button type="submit" disabled={!dirty || save.isPending}>
           {t('common.buttons.update')}
         </Button>

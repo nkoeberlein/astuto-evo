@@ -172,7 +172,7 @@ export function PostPage({ postSlug }: { postSlug: string }) {
               </form>
             ) : (
               <>
-                <h1 className="text-2xl font-bold tracking-tight">{post.title}</h1>
+                <h1 className="text-2xl font-semibold tracking-tight">{post.title}</h1>
                 <div className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground">
                   <StatusBadge status={status} />
                   {post.author ? (

@@ -29,7 +29,7 @@ export function ForgotPasswordPage() {
   return (
     <div className="mx-auto w-full max-w-md py-8">
       <div className="rounded-xl border border-border/80 bg-card p-6 shadow-xs sm:p-8">
-        <h1 className="mb-6 text-center text-2xl font-bold tracking-tight">
+        <h1 className="mb-6 text-center text-2xl font-semibold tracking-tight">
           {t('common.forms.auth.forgot_password')}
         </h1>
 
