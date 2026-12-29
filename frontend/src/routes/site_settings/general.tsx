@@ -1,18 +1,18 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { auditEventsQuery } from '@/api/queries'
+import { generalSettingsQuery } from '@/api/queries'
 import { ErrorView } from '@/features/layout/ErrorView'
-import { AuditLogPage } from '@/features/site-settings/AuditLogPage'
+import { GeneralPage } from '@/features/site-settings/general/GeneralPage'
 import { requireAdmin } from '@/features/site-settings/route'
 import { SiteSettingsLayout } from '@/features/site-settings/SiteSettingsLayout'
 
-export const Route = createFileRoute('/site_settings/audit_log')({
+export const Route = createFileRoute('/site_settings/general')({
   loader: async ({ context: { queryClient }, location }) => {
     await requireAdmin(queryClient, location)
-    await queryClient.ensureInfiniteQueryData(auditEventsQuery(null))
+    await queryClient.ensureQueryData(generalSettingsQuery)
   },
   component: () => (
     <SiteSettingsLayout>
-      <AuditLogPage />
+      <GeneralPage />
     </SiteSettingsLayout>
   ),
   errorComponent: ({ error }) => <ErrorView error={error} />,

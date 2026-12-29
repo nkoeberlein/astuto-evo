@@ -83,6 +83,10 @@ RSpec.configure do |config|
           description: 'A Board is an entity that groups related Posts together.'
         },
         {
+          name: 'Changelog',
+          description: 'A Changelog entry is a release note for the Users of the feedback space, shown on the changelog page, in its RSS feed and in the widget. It can link the Posts it delivers; when it is published, their followers get an email. Entries created through the API are drafts unless `published` is true. Release pipelines pass the release tag as `external_id`: sending the same `external_id` again updates that entry instead of adding a second one.'
+        },
+        {
           name: 'Comments',
           description: 'A Comment can be written to reply to a Post or to another Comment. Moreover, administrators and moderators can mark a Comment as a "Post update": this is usually used to notify Users that some progress has been made in a Post.'
         },
@@ -109,6 +113,7 @@ RSpec.configure do |config|
           Error: Swagger::Schemas.Error,
           Id: Swagger::Schemas.Id,
           Board: Swagger::Schemas.Board,
+          ChangelogEntry: Swagger::Schemas.ChangelogEntry,
           Comment: Swagger::Schemas.Comment,
           PostStatus: Swagger::Schemas.PostStatus,
           Post: Swagger::Schemas.Post,

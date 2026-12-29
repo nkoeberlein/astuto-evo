@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/button'
 import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
 import { useI18n } from '@/lib/i18n'
-import { CheckboxField, SettingsSection, TextField } from './fields'
+import { CheckboxField, SettingsSection, TextField } from '../fields'
 
 type Draft = Required<{ [K in keyof UpdateSamlSettings]: NonNullable<UpdateSamlSettings[K]> }>
 

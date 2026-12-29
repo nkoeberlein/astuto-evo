@@ -5,6 +5,7 @@ import { FormError } from '@/components/FormError'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { useI18n } from '@/lib/i18n'
+import { cn, textLink } from '@/lib/utils'
 
 export function ResetPasswordPage({ resetPasswordToken }: { resetPasswordToken: string }) {
   const { t } = useI18n()
@@ -36,7 +37,7 @@ export function ResetPasswordPage({ resetPasswordToken }: { resetPasswordToken: 
   return (
     <div className="mx-auto w-full max-w-md py-8">
       <div className="rounded-xl border border-border/80 bg-card p-6 shadow-xs sm:p-8">
-        <h1 className="mb-6 text-center text-2xl font-bold tracking-tight">
+        <h1 className="mb-6 text-center text-2xl font-semibold">
           {t('common.forms.auth.change_password')}
         </h1>
 
@@ -84,7 +85,7 @@ export function ResetPasswordPage({ resetPasswordToken }: { resetPasswordToken: 
         </form>
 
         <div className="mt-6 border-t border-border/70 pt-4 text-center text-sm">
-          <Link to="/login" className="font-medium text-primary hover:underline">
+          <Link to="/login" className={cn('font-medium', textLink)}>
             {t('common.forms.auth.log_in')}
           </Link>
         </div>

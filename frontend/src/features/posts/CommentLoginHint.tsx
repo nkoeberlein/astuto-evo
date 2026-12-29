@@ -1,6 +1,7 @@
 import { Link } from '@tanstack/react-router'
 import { useLoginRedirect } from '@/features/auth/redirect'
 import { useI18n } from '@/lib/i18n'
+import { textLink } from '@/lib/utils'
 
 // Shown instead of the comment form to visitors; returns to the post after login
 export function CommentLoginHint() {
@@ -9,7 +10,7 @@ export function CommentLoginHint() {
 
   return (
     <p className="text-sm text-muted-foreground">
-      <Link to="/login" search={{ redirect: loginRedirect }} className="text-primary underline">
+      <Link to="/login" search={{ redirect: loginRedirect }} className={textLink}>
         {t('post.new_comment.not_logged_in')}
       </Link>
     </p>

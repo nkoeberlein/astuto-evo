@@ -16,13 +16,14 @@ describe('EvoLogo & branding', () => {
     expect(screen.getByText('Evo')).toBeInTheDocument()
   })
 
-  it('renders Powered by Astuto Evolution (Evo) in SiteFooter', () => {
+  it('renders Powered by Astuto Evolution once in SiteFooter', () => {
     render(
       <I18nProvider locale="en" translations={{ common: { powered_by: 'Powered by' } }}>
         <SiteFooter showPoweredBy={true} />
       </I18nProvider>,
     )
-    expect(screen.getByText(/Powered by Astuto Evolution/)).toBeInTheDocument()
-    expect(screen.getByText('Evo')).toBeInTheDocument()
+    expect(screen.getByRole('link')).toHaveTextContent(/^Powered by Astuto Evolution$/)
+    // The short name is not repeated after the full one
+    expect(screen.queryByText('Evo')).not.toBeInTheDocument()
   })
 })

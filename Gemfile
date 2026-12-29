@@ -5,7 +5,7 @@ ruby '4.0.9'
 
 gem 'rake', '13.4.2'
 
-gem 'rails', '8.1.4'
+gem 'rails', '8.1.4.1'
 
 # Default gems that are no longer part of Ruby's standard library (Ruby >= 3.4)
 gem 'base64'
@@ -17,11 +17,11 @@ gem 'observer'
 
 gem 'pg', '1.7.0'
 
-gem 'puma', '8.0.2'
+gem 'puma', '8.0.6'
 
 gem 'jbuilder', '2.15.1'
 
-gem 'bootsnap', '1.26.0', require: false
+gem 'bootsnap', '1.27.1', require: false
 
 # HTTP requests
 gem 'httparty', '0.24.3'

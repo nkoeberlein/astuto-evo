@@ -15,7 +15,7 @@
 > **Astuto Evolution continues [astuto/astuto](https://github.com/astuto/astuto)**, created by [@riggraz](https://github.com/riggraz) and archived in January 2026 ([end-of-life announcement](https://github.com/astuto/astuto/issues/487)).
 > It keeps everything Astuto already does and moves it forward: a current, secure stack, a new user interface and AI-native features such as an MCP server.
 >
-> **Status:** work in progress towards **2.0**. Not released yet – see the [roadmap](roadmap.md).
+> **Status:** **2.0.0** is released (30.12.2026). Next: 2.x features and the TypeScript rewrite for v3 – see the [roadmap](roadmap.md).
 
 Astuto Evolution helps you collect, manage and prioritize feedback from your customers, so you can build a better product.
 
@@ -48,7 +48,7 @@ Astuto Evolution helps you collect, manage and prioritize feedback from your cus
 | | Astuto 1.x (archived) | Astuto Evolution 2.0 |
 |---|---|---|
 | Ruby / Rails | 3.0 / 6.1 (end of life) | 4.0 / 8.1 |
-| PostgreSQL | 14 (EOL 11/2026) | 18 (19 once it is released) |
+| PostgreSQL | 14 (EOL 11/2026) | 19 (18 works too) |
 | Docker image | `riggraz/astuto` (amd64) | `ghcr.io/nkoeberlein/astuto-evo` (amd64 + arm64) |
 | User interface | React 16, Bootstrap 4 | rebuilt: React 19, TypeScript, Tailwind, every page at `/` |
 | AI / MCP | – | MCP server, opt-in AI discussion summary |
@@ -63,7 +63,7 @@ Upgrading an existing Astuto installation: see [UPGRADING.md](UPGRADING.md).
 
 - **New UI** (React 19 + TanStack) for every page: boards, posts, roadmap, embedding, login / sign-up / password with OAuth, moderation, all site settings, profile. The legacy React 16 / Redux / Bootstrap 4 frontend and its gems and packages are gone
 - **Design system:** branding over CSS variables (reusing your current site colors), dark mode, WCAG 2.2 AA, mobile first
-- **AI-native features:** MCP server under `/mcp` with API-key auth (already part of the alpha) so assistants like Claude, Cursor and others can search, read, create and triage feedback; duplicate detection while posting (Postgres full-text search, optionally semantic with pgvector); discussion summaries and tag/board suggestions, all strictly opt-in per site settings
+- **AI-native features:** MCP server under `/mcp` with API-key auth so assistants like Claude, Cursor and others can search, read, create and triage feedback; duplicate detection while posting (Postgres full-text search, optionally semantic with pgvector); discussion summaries and tag/board suggestions, all strictly opt-in per site settings
 - **Operations:** webhook error visibility (delivery log per webhook), "send test mail" for site settings, configurable favicon and header links, roadmap can be disabled, instance-wide default sort order, OAuth-only login option
 - **Several feedback spaces per instance** (multi-tenancy) with subdomains, custom domains with automatic TLS and an instance admin page, for companies with several products or brands
 
@@ -77,7 +77,7 @@ Upgrading an existing Astuto installation: see [UPGRADING.md](UPGRADING.md).
 
 ## Get started
 
-**2.0.0-beta.1** is available as `ghcr.io/nkoeberlein/astuto-evo:2.0.0-beta.1` (amd64 + arm64) for testing. It is a beta: back up your database before trying it on existing data, and see [CHANGELOG.md](CHANGELOG.md) for what is done and what is missing.
+**2.0.0** is available as `ghcr.io/nkoeberlein/astuto-evo:2.0.0` (also `:2.0` for the latest 2.0.x and `:latest`; amd64 + arm64, signed, see [docs/releasing.md](docs/releasing.md#verifying-an-image)). Coming from Astuto 1.x: back up your database and read [UPGRADING.md](UPGRADING.md); [CHANGELOG.md](CHANGELOG.md) lists every change.
 
 To run it from source:
 
@@ -107,6 +107,7 @@ Guides in this repository:
 - [Feedback widget for your own site, with visitor sign-in](docs/widget.md)
 - [MCP server and AI features](docs/mcp-and-ai.md)
 - [Single sign-on: OAuth (provider settings), SAML and LDAP](docs/sso.md)
+- [Who can sign up and post: private spaces, email domains, approvals, invitations](docs/access-control.md)
 - [Account lockout](docs/account-lockout.md) and [two-factor authentication](docs/two-factor-authentication.md)
 - [Privacy and GDPR: stored data, export, deletion, retention](docs/privacy.md)
 - [AGPL in companies: FAQ](docs/agpl-faq.md)

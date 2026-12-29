@@ -227,7 +227,7 @@ de:
         show_vote_count: 'Stimmenanzahl für Nutzer*innen anzeigen'
         show_vote_button_in_board: 'Zeige Abstimm-Buttons auf der Übersichtsseite an'
         hide_unused_statuses_in_filter_by_status: 'Ungenutzte Status im Statusfilter ausblenden'
-        show_powered_by: '"Powered by Astuto" anzeigen'
+        show_powered_by: '"Powered by Astuto Evolution" anzeigen'
         root_board_id: 'Root-Page'
         logo_links_to: 'Logo verlinkt auf'
         logo_custom_url: 'Eigene URL des Logos'

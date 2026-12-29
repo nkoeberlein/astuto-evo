@@ -10,7 +10,7 @@ import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
 import { formatRelativeTime } from '@/lib/format'
 import { useI18n } from '@/lib/i18n'
-import { SettingsSection, TextField } from './fields'
+import { SettingsSection, TextField } from '../fields'
 import {
   filterInvitations,
   type InvitationFilter,
@@ -24,9 +24,7 @@ export function InvitationsSettingsPage() {
   const { t } = useI18n()
   return (
     <div className="space-y-6">
-      <h2 className="text-xl font-semibold tracking-tight">
-        {t('site_settings.menu.invitations')}
-      </h2>
+      <h2 className="text-xl font-semibold">{t('site_settings.menu.invitations')}</h2>
       <NewInvitations />
       <PastInvitations />
     </div>

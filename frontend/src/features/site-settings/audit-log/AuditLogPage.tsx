@@ -6,6 +6,7 @@ import { FilterChip } from '@/components/FilterChip'
 import { Button } from '@/components/ui/button'
 import { formatRelativeTime } from '@/lib/format'
 import { useI18n } from '@/lib/i18n'
+import { cn, textLink } from '@/lib/utils'
 import { auditValue, translatedOr } from './audit'
 
 // Site settings › Audit log: who changed what in moderation and settings (admins)
@@ -18,9 +19,7 @@ export function AuditLogPage() {
   return (
     <div className="space-y-6">
       <div className="space-y-1">
-        <h2 className="text-xl font-semibold tracking-tight">
-          {t('site_settings.menu.audit_log')}
-        </h2>
+        <h2 className="text-xl font-semibold">{t('site_settings.menu.audit_log')}</h2>
         <p className="text-sm text-muted-foreground">{t('site_settings.audit_log.description')}</p>
       </div>
 
@@ -76,7 +75,7 @@ function AuditEntry({ event }: { event: AuditEvent }) {
         <span>{action}</span>
         {event.subjectLabel &&
           (event.subjectPath ? (
-            <a href={event.subjectPath} className="font-medium text-primary hover:underline">
+            <a href={event.subjectPath} className={cn('font-medium', textLink)}>
               {event.subjectLabel}
             </a>
           ) : (

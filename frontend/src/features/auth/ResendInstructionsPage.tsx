@@ -5,6 +5,7 @@ import { FormError } from '@/components/FormError'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { useI18n } from '@/lib/i18n'
+import { cn, textLink } from '@/lib/utils'
 
 const TITLES = {
   confirmation: 'common.forms.auth.resend_confirmation_instructions',
@@ -32,7 +33,7 @@ export function ResendInstructionsPage({ kind }: { kind: 'confirmation' | 'unloc
   return (
     <div className="mx-auto w-full max-w-md py-8">
       <div className="rounded-xl border border-border/80 bg-card p-6 shadow-xs sm:p-8">
-        <h1 className="mb-6 text-center text-2xl font-bold tracking-tight">{t(TITLES[kind])}</h1>
+        <h1 className="mb-6 text-center text-2xl font-semibold">{t(TITLES[kind])}</h1>
 
         {sentMessage ? (
           <p role="status" className="text-center text-sm text-foreground">
@@ -63,7 +64,7 @@ export function ResendInstructionsPage({ kind }: { kind: 'confirmation' | 'unloc
         )}
 
         <div className="mt-6 border-t border-border/70 pt-4 text-center text-sm">
-          <Link to="/login" className="font-medium text-primary hover:underline">
+          <Link to="/login" className={cn('font-medium', textLink)}>
             {t('common.forms.auth.log_in')}
           </Link>
         </div>

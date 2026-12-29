@@ -1,22 +1,21 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { webhooksQuery, webhookTemplatesQuery, webhookVariablesQuery } from '@/api/queries'
+import { boardsQuery, generalSettingsQuery } from '@/api/queries'
 import { ErrorView } from '@/features/layout/ErrorView'
+import { HeaderPage } from '@/features/site-settings/general/HeaderPage'
 import { requireAdmin } from '@/features/site-settings/route'
 import { SiteSettingsLayout } from '@/features/site-settings/SiteSettingsLayout'
-import { WebhooksSettingsPage } from '@/features/site-settings/WebhooksSettingsPage'
 
-export const Route = createFileRoute('/site_settings/webhooks')({
+export const Route = createFileRoute('/site_settings/header')({
   loader: async ({ context: { queryClient }, location }) => {
     await requireAdmin(queryClient, location)
     await Promise.all([
-      queryClient.ensureQueryData(webhooksQuery),
-      queryClient.ensureQueryData(webhookVariablesQuery),
-      queryClient.ensureQueryData(webhookTemplatesQuery),
+      queryClient.ensureQueryData(boardsQuery),
+      queryClient.ensureQueryData(generalSettingsQuery),
     ])
   },
   component: () => (
     <SiteSettingsLayout>
-      <WebhooksSettingsPage />
+      <HeaderPage />
     </SiteSettingsLayout>
   ),
   errorComponent: ({ error }) => <ErrorView error={error} />,

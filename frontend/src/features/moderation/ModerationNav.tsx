@@ -11,7 +11,7 @@ export function ModerationNav() {
 
   return (
     <div className="flex flex-wrap items-center justify-between gap-3">
-      <h1 className="text-2xl font-semibold tracking-tight">{t('header.menu.moderation')}</h1>
+      <h1 className="text-2xl font-semibold">{t('header.menu.moderation')}</h1>
       <nav className="flex gap-1" aria-label={t('header.menu.moderation')}>
         <Link
           to="/moderation/feedback"

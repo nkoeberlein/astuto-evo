@@ -19,6 +19,10 @@ export const LOCALE_NAMES: Record<string, string> = {
   nl: '🇳🇱 Nederlands',
   sr: '🇷🇸 Српски',
   sv: '🇸🇪 Svenska',
+  ja: '🇯🇵 日本語',
+  ko: '🇰🇷 한국어',
+  ar: '🇸🇦 العربية',
+  he: '🇮🇱 עברית',
 }
 
 // The editable part of the settings; the rest (multiTenancy, availableLocales) is read-only

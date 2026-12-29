@@ -11,6 +11,7 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { useI18n } from '@/lib/i18n'
 import { isModerator } from '@/lib/roles'
+import { textLink } from '@/lib/utils'
 import { ChangelogEntryForm } from './ChangelogEntryForm'
 
 // Release notes; moderators write, publish and edit entries here
@@ -25,7 +26,7 @@ export function ChangelogPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-2xl font-semibold tracking-tight">{t('changelog.title')}</h1>
+        <h1 className="text-2xl font-semibold">{t('changelog.title')}</h1>
         <div className="flex items-center gap-3">
           {!session.tenant.settings.isPrivate && (
             <a
@@ -100,7 +101,7 @@ function EntryCard({ entry, canEdit }: { entry: ChangelogEntry; canEdit: boolean
           )}
         </div>
         <h2 id={`entry-${entry.id}-title`} className="text-lg font-semibold">
-          {entry.title}
+          <bdi>{entry.title}</bdi>
         </h2>
       </header>
       {entry.body && <Markdown>{entry.body}</Markdown>}
@@ -110,12 +111,8 @@ function EntryCard({ entry, canEdit }: { entry: ChangelogEntry; canEdit: boolean
           <ul className="flex flex-wrap gap-x-4 gap-y-1">
             {entry.posts.map((post) => (
               <li key={post.id}>
-                <Link
-                  to="/posts/$postSlug"
-                  params={{ postSlug: post.slug }}
-                  className="text-primary hover:underline"
-                >
-                  {post.title}
+                <Link to="/posts/$postSlug" params={{ postSlug: post.slug }} className={textLink}>
+                  <bdi>{post.title}</bdi>
                 </Link>
               </li>
             ))}

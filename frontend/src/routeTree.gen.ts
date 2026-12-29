@@ -25,17 +25,22 @@ import { Route as ModerationUsersRouteImport } from './routes/moderation.users'
 import { Route as PasswordForgotRouteImport } from './routes/password.forgot'
 import { Route as PasswordResetRouteImport } from './routes/password.reset'
 import { Route as PostsPostSlugRouteImport } from './routes/posts.$postSlug'
-import { Route as Site_settingsAppearanceRouteImport } from './routes/site_settings.appearance'
-import { Route as Site_settingsAudit_logRouteImport } from './routes/site_settings.audit_log'
-import { Route as Site_settingsAuthenticationRouteImport } from './routes/site_settings.authentication'
-import { Route as Site_settingsBoardsRouteImport } from './routes/site_settings.boards'
-import { Route as Site_settingsGeneralRouteImport } from './routes/site_settings.general'
-import { Route as Site_settingsInvitationsRouteImport } from './routes/site_settings.invitations'
-import { Route as Site_settingsPost_statusesRouteImport } from './routes/site_settings.post_statuses'
-import { Route as Site_settingsRoadmapRouteImport } from './routes/site_settings.roadmap'
-import { Route as Site_settingsTagsRouteImport } from './routes/site_settings.tags'
-import { Route as Site_settingsWebhooksRouteImport } from './routes/site_settings.webhooks'
-import { Route as Site_settingsWidgetRouteImport } from './routes/site_settings.widget'
+import { Route as Site_settingsAccessRouteImport } from './routes/site_settings/access'
+import { Route as Site_settingsAppearanceRouteImport } from './routes/site_settings/appearance'
+import { Route as Site_settingsAudit_logRouteImport } from './routes/site_settings/audit_log'
+import { Route as Site_settingsAuthenticationRouteImport } from './routes/site_settings/authentication'
+import { Route as Site_settingsBoard_displayRouteImport } from './routes/site_settings/board_display'
+import { Route as Site_settingsBoardsRouteImport } from './routes/site_settings/boards'
+import { Route as Site_settingsEmailsRouteImport } from './routes/site_settings/emails'
+import { Route as Site_settingsGeneralRouteImport } from './routes/site_settings/general'
+import { Route as Site_settingsHeaderRouteImport } from './routes/site_settings/header'
+import { Route as Site_settingsInvitationsRouteImport } from './routes/site_settings/invitations'
+import { Route as Site_settingsModerationRouteImport } from './routes/site_settings/moderation'
+import { Route as Site_settingsPost_statusesRouteImport } from './routes/site_settings/post_statuses'
+import { Route as Site_settingsRoadmapRouteImport } from './routes/site_settings/roadmap'
+import { Route as Site_settingsTagsRouteImport } from './routes/site_settings/tags'
+import { Route as Site_settingsWebhooksRouteImport } from './routes/site_settings/webhooks'
+import { Route as Site_settingsWidgetRouteImport } from './routes/site_settings/widget'
 import { Route as UnlockNewRouteImport } from './routes/unlock.new'
 
 const IndexRoute = IndexRouteImport.update({
@@ -118,6 +123,11 @@ const PostsPostSlugRoute = PostsPostSlugRouteImport.update({
   path: '/posts/$postSlug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Site_settingsAccessRoute = Site_settingsAccessRouteImport.update({
+  id: '/site_settings/access',
+  path: '/site_settings/access',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const Site_settingsAppearanceRoute = Site_settingsAppearanceRouteImport.update({
   id: '/site_settings/appearance',
   path: '/site_settings/appearance',
@@ -134,14 +144,30 @@ const Site_settingsAuthenticationRoute =
     path: '/site_settings/authentication',
     getParentRoute: () => rootRouteImport,
   } as any)
+const Site_settingsBoard_displayRoute =
+  Site_settingsBoard_displayRouteImport.update({
+    id: '/site_settings/board_display',
+    path: '/site_settings/board_display',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const Site_settingsBoardsRoute = Site_settingsBoardsRouteImport.update({
   id: '/site_settings/boards',
   path: '/site_settings/boards',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Site_settingsEmailsRoute = Site_settingsEmailsRouteImport.update({
+  id: '/site_settings/emails',
+  path: '/site_settings/emails',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const Site_settingsGeneralRoute = Site_settingsGeneralRouteImport.update({
   id: '/site_settings/general',
   path: '/site_settings/general',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Site_settingsHeaderRoute = Site_settingsHeaderRouteImport.update({
+  id: '/site_settings/header',
+  path: '/site_settings/header',
   getParentRoute: () => rootRouteImport,
 } as any)
 const Site_settingsInvitationsRoute =
@@ -150,6 +176,11 @@ const Site_settingsInvitationsRoute =
     path: '/site_settings/invitations',
     getParentRoute: () => rootRouteImport,
   } as any)
+const Site_settingsModerationRoute = Site_settingsModerationRouteImport.update({
+  id: '/site_settings/moderation',
+  path: '/site_settings/moderation',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const Site_settingsPost_statusesRoute =
   Site_settingsPost_statusesRouteImport.update({
     id: '/site_settings/post_statuses',
@@ -199,12 +230,17 @@ export interface FileRoutesByFullPath {
   '/password/forgot': typeof PasswordForgotRoute
   '/password/reset': typeof PasswordResetRoute
   '/posts/$postSlug': typeof PostsPostSlugRoute
+  '/site_settings/access': typeof Site_settingsAccessRoute
   '/site_settings/appearance': typeof Site_settingsAppearanceRoute
   '/site_settings/audit_log': typeof Site_settingsAudit_logRoute
   '/site_settings/authentication': typeof Site_settingsAuthenticationRoute
+  '/site_settings/board_display': typeof Site_settingsBoard_displayRoute
   '/site_settings/boards': typeof Site_settingsBoardsRoute
+  '/site_settings/emails': typeof Site_settingsEmailsRoute
   '/site_settings/general': typeof Site_settingsGeneralRoute
+  '/site_settings/header': typeof Site_settingsHeaderRoute
   '/site_settings/invitations': typeof Site_settingsInvitationsRoute
+  '/site_settings/moderation': typeof Site_settingsModerationRoute
   '/site_settings/post_statuses': typeof Site_settingsPost_statusesRoute
   '/site_settings/roadmap': typeof Site_settingsRoadmapRoute
   '/site_settings/tags': typeof Site_settingsTagsRoute
@@ -229,12 +265,17 @@ export interface FileRoutesByTo {
   '/password/forgot': typeof PasswordForgotRoute
   '/password/reset': typeof PasswordResetRoute
   '/posts/$postSlug': typeof PostsPostSlugRoute
+  '/site_settings/access': typeof Site_settingsAccessRoute
   '/site_settings/appearance': typeof Site_settingsAppearanceRoute
   '/site_settings/audit_log': typeof Site_settingsAudit_logRoute
   '/site_settings/authentication': typeof Site_settingsAuthenticationRoute
+  '/site_settings/board_display': typeof Site_settingsBoard_displayRoute
   '/site_settings/boards': typeof Site_settingsBoardsRoute
+  '/site_settings/emails': typeof Site_settingsEmailsRoute
   '/site_settings/general': typeof Site_settingsGeneralRoute
+  '/site_settings/header': typeof Site_settingsHeaderRoute
   '/site_settings/invitations': typeof Site_settingsInvitationsRoute
+  '/site_settings/moderation': typeof Site_settingsModerationRoute
   '/site_settings/post_statuses': typeof Site_settingsPost_statusesRoute
   '/site_settings/roadmap': typeof Site_settingsRoadmapRoute
   '/site_settings/tags': typeof Site_settingsTagsRoute
@@ -260,12 +301,17 @@ export interface FileRoutesById {
   '/password/forgot': typeof PasswordForgotRoute
   '/password/reset': typeof PasswordResetRoute
   '/posts/$postSlug': typeof PostsPostSlugRoute
+  '/site_settings/access': typeof Site_settingsAccessRoute
   '/site_settings/appearance': typeof Site_settingsAppearanceRoute
   '/site_settings/audit_log': typeof Site_settingsAudit_logRoute
   '/site_settings/authentication': typeof Site_settingsAuthenticationRoute
+  '/site_settings/board_display': typeof Site_settingsBoard_displayRoute
   '/site_settings/boards': typeof Site_settingsBoardsRoute
+  '/site_settings/emails': typeof Site_settingsEmailsRoute
   '/site_settings/general': typeof Site_settingsGeneralRoute
+  '/site_settings/header': typeof Site_settingsHeaderRoute
   '/site_settings/invitations': typeof Site_settingsInvitationsRoute
+  '/site_settings/moderation': typeof Site_settingsModerationRoute
   '/site_settings/post_statuses': typeof Site_settingsPost_statusesRoute
   '/site_settings/roadmap': typeof Site_settingsRoadmapRoute
   '/site_settings/tags': typeof Site_settingsTagsRoute
@@ -292,12 +338,17 @@ export interface FileRouteTypes {
     | '/password/forgot'
     | '/password/reset'
     | '/posts/$postSlug'
+    | '/site_settings/access'
     | '/site_settings/appearance'
     | '/site_settings/audit_log'
     | '/site_settings/authentication'
+    | '/site_settings/board_display'
     | '/site_settings/boards'
+    | '/site_settings/emails'
     | '/site_settings/general'
+    | '/site_settings/header'
     | '/site_settings/invitations'
+    | '/site_settings/moderation'
     | '/site_settings/post_statuses'
     | '/site_settings/roadmap'
     | '/site_settings/tags'
@@ -322,12 +373,17 @@ export interface FileRouteTypes {
     | '/password/forgot'
     | '/password/reset'
     | '/posts/$postSlug'
+    | '/site_settings/access'
     | '/site_settings/appearance'
     | '/site_settings/audit_log'
     | '/site_settings/authentication'
+    | '/site_settings/board_display'
     | '/site_settings/boards'
+    | '/site_settings/emails'
     | '/site_settings/general'
+    | '/site_settings/header'
     | '/site_settings/invitations'
+    | '/site_settings/moderation'
     | '/site_settings/post_statuses'
     | '/site_settings/roadmap'
     | '/site_settings/tags'
@@ -352,12 +408,17 @@ export interface FileRouteTypes {
     | '/password/forgot'
     | '/password/reset'
     | '/posts/$postSlug'
+    | '/site_settings/access'
     | '/site_settings/appearance'
     | '/site_settings/audit_log'
     | '/site_settings/authentication'
+    | '/site_settings/board_display'
     | '/site_settings/boards'
+    | '/site_settings/emails'
     | '/site_settings/general'
+    | '/site_settings/header'
     | '/site_settings/invitations'
+    | '/site_settings/moderation'
     | '/site_settings/post_statuses'
     | '/site_settings/roadmap'
     | '/site_settings/tags'
@@ -383,12 +444,17 @@ export interface RootRouteChildren {
   PasswordForgotRoute: typeof PasswordForgotRoute
   PasswordResetRoute: typeof PasswordResetRoute
   PostsPostSlugRoute: typeof PostsPostSlugRoute
+  Site_settingsAccessRoute: typeof Site_settingsAccessRoute
   Site_settingsAppearanceRoute: typeof Site_settingsAppearanceRoute
   Site_settingsAudit_logRoute: typeof Site_settingsAudit_logRoute
   Site_settingsAuthenticationRoute: typeof Site_settingsAuthenticationRoute
+  Site_settingsBoard_displayRoute: typeof Site_settingsBoard_displayRoute
   Site_settingsBoardsRoute: typeof Site_settingsBoardsRoute
+  Site_settingsEmailsRoute: typeof Site_settingsEmailsRoute
   Site_settingsGeneralRoute: typeof Site_settingsGeneralRoute
+  Site_settingsHeaderRoute: typeof Site_settingsHeaderRoute
   Site_settingsInvitationsRoute: typeof Site_settingsInvitationsRoute
+  Site_settingsModerationRoute: typeof Site_settingsModerationRoute
   Site_settingsPost_statusesRoute: typeof Site_settingsPost_statusesRoute
   Site_settingsRoadmapRoute: typeof Site_settingsRoadmapRoute
   Site_settingsTagsRoute: typeof Site_settingsTagsRoute
@@ -511,6 +577,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PostsPostSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/site_settings/access': {
+      id: '/site_settings/access'
+      path: '/site_settings/access'
+      fullPath: '/site_settings/access'
+      preLoaderRoute: typeof Site_settingsAccessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/site_settings/appearance': {
       id: '/site_settings/appearance'
       path: '/site_settings/appearance'
@@ -532,11 +605,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Site_settingsAuthenticationRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/site_settings/board_display': {
+      id: '/site_settings/board_display'
+      path: '/site_settings/board_display'
+      fullPath: '/site_settings/board_display'
+      preLoaderRoute: typeof Site_settingsBoard_displayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/site_settings/boards': {
       id: '/site_settings/boards'
       path: '/site_settings/boards'
       fullPath: '/site_settings/boards'
       preLoaderRoute: typeof Site_settingsBoardsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/site_settings/emails': {
+      id: '/site_settings/emails'
+      path: '/site_settings/emails'
+      fullPath: '/site_settings/emails'
+      preLoaderRoute: typeof Site_settingsEmailsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/site_settings/general': {
@@ -546,11 +633,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Site_settingsGeneralRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/site_settings/header': {
+      id: '/site_settings/header'
+      path: '/site_settings/header'
+      fullPath: '/site_settings/header'
+      preLoaderRoute: typeof Site_settingsHeaderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/site_settings/invitations': {
       id: '/site_settings/invitations'
       path: '/site_settings/invitations'
       fullPath: '/site_settings/invitations'
       preLoaderRoute: typeof Site_settingsInvitationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/site_settings/moderation': {
+      id: '/site_settings/moderation'
+      path: '/site_settings/moderation'
+      fullPath: '/site_settings/moderation'
+      preLoaderRoute: typeof Site_settingsModerationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/site_settings/post_statuses': {
@@ -615,12 +716,17 @@ const rootRouteChildren: RootRouteChildren = {
   PasswordForgotRoute: PasswordForgotRoute,
   PasswordResetRoute: PasswordResetRoute,
   PostsPostSlugRoute: PostsPostSlugRoute,
+  Site_settingsAccessRoute: Site_settingsAccessRoute,
   Site_settingsAppearanceRoute: Site_settingsAppearanceRoute,
   Site_settingsAudit_logRoute: Site_settingsAudit_logRoute,
   Site_settingsAuthenticationRoute: Site_settingsAuthenticationRoute,
+  Site_settingsBoard_displayRoute: Site_settingsBoard_displayRoute,
   Site_settingsBoardsRoute: Site_settingsBoardsRoute,
+  Site_settingsEmailsRoute: Site_settingsEmailsRoute,
   Site_settingsGeneralRoute: Site_settingsGeneralRoute,
+  Site_settingsHeaderRoute: Site_settingsHeaderRoute,
   Site_settingsInvitationsRoute: Site_settingsInvitationsRoute,
+  Site_settingsModerationRoute: Site_settingsModerationRoute,
   Site_settingsPost_statusesRoute: Site_settingsPost_statusesRoute,
   Site_settingsRoadmapRoute: Site_settingsRoadmapRoute,
   Site_settingsTagsRoute: Site_settingsTagsRoute,

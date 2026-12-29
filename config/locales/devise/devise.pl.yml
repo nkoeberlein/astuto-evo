@@ -61,7 +61,7 @@ pl:
       not_found: 'nie znaleziono'
       not_locked: 'nie był zablokowany'
       not_saved:
-        one: '1 error prohibited this %{resource} from being saved:'
-        few: '%{count} errors prohibited this %{resource} from being saved:'
-        many: '%{count} errors prohibited this %{resource} from being saved:'
-        other: '%{count} errors prohibited this %{resource} from being saved:'
+        one: 'Nie można zapisać: %{resource}, z powodu 1 błędu:'
+        few: 'Nie można zapisać: %{resource}, z powodu %{count} błędów:'
+        many: 'Nie można zapisać: %{resource}, z powodu %{count} błędów:'
+        other: 'Nie można zapisać: %{resource}, z powodu %{count} błędów:'

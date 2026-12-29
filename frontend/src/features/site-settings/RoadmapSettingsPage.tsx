@@ -12,6 +12,7 @@ import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
 import { useI18n } from '@/lib/i18n'
 import { toggleId } from '@/lib/search-params'
+import { textLink } from '@/lib/utils'
 import { type EmbedOptions, embedCode } from './embed'
 import { CheckboxField, SettingsSection } from './fields'
 
@@ -29,12 +30,12 @@ export function RoadmapSettingsPage() {
 
   return (
     <div className="space-y-6">
-      <h2 className="text-xl font-semibold tracking-tight">{t('site_settings.roadmap.title')}</h2>
+      <h2 className="text-xl font-semibold">{t('site_settings.roadmap.title')}</h2>
       {!session.tenant.settings.roadmapEnabled && (
         <p className="rounded-lg border border-dashed p-4 text-sm text-muted-foreground">
           {t('site_settings.general.roadmap_enabled_help')}{' '}
-          <Link to="/site_settings/general" className="text-primary underline">
-            {t('site_settings.menu.general')}
+          <Link to="/site_settings/header" className={textLink}>
+            {t('site_settings.menu.header')}
           </Link>
         </p>
       )}

@@ -1,0 +1,24 @@
+/* IBM Plex, self-hosted (Fontsource packages, bundled by Vite; no third-party requests).
+   Every face has a unicode-range: browsers download only the scripts a page shows.
+   Chinese, Japanese and Korean use the system fonts. */
+
+/* Latin, Vietnamese, Cyrillic, Greek: one variable file per script for every weight */
+@import "@fontsource-variable/ibm-plex-sans/wght.css";
+@import "@fontsource-variable/ibm-plex-sans/wght-italic.css";
+
+/* Right-to-left languages and Hindi: matching Plex families, only their own script */
+@import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-500.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-600.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-700.css";
+@import "@fontsource/ibm-plex-sans-hebrew/hebrew-400.css";
+@import "@fontsource/ibm-plex-sans-hebrew/hebrew-500.css";
+@import "@fontsource/ibm-plex-sans-hebrew/hebrew-600.css";
+@import "@fontsource/ibm-plex-sans-hebrew/hebrew-700.css";
+@import "@fontsource/ibm-plex-sans-devanagari/devanagari-400.css";
+@import "@fontsource/ibm-plex-sans-devanagari/devanagari-500.css";
+@import "@fontsource/ibm-plex-sans-devanagari/devanagari-600.css";
+@import "@fontsource/ibm-plex-sans-devanagari/devanagari-700.css";
+
+/* Code, CSS and header link fields */
+@import "@fontsource/ibm-plex-mono/400.css";

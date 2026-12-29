@@ -45,7 +45,8 @@ Rails.application.routes.draw do
     %w[feedback users].each do |section|
       get "/moderation/#{section}", to: 'spa#show', as: "moderation_#{section}"
     end
-    %w[general authentication boards post_statuses tags roadmap webhooks widget invitations appearance audit_log].each do |section|
+    %w[general header appearance emails boards board_display post_statuses tags roadmap access moderation
+       authentication invitations audit_log webhooks widget].each do |section|
       get "/site_settings/#{section}", to: 'spa#show', as: "site_settings_#{section}"
     end
     # The v2 frontend lived under /next until 2.0; old links and embed codes keep working
@@ -172,6 +173,7 @@ Rails.application.routes.draw do
       namespace :v1 do
         resources :boards, only: [:index, :show, :create]
         resources :post_statuses, only: [:index]
+        resources :changelog_entries, only: [:index, :show, :create, :update, :destroy]
         resources :posts, only: [:index, :show, :create, :update, :destroy] do
           member do
             put :update_board

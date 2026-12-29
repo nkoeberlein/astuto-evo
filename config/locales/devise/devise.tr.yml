@@ -61,5 +61,5 @@ tr:
       not_found: 'bulunamadı'
       not_locked: 'kilitlenmemiş'
       not_saved:
-        one: '1 error prohibited this %{resource} from being saved:'
-        other: '%{count} errors prohibited this %{resource} from being saved:'
+        one: '1 hata nedeniyle bu %{resource} kaydedilemedi:'
+        other: '%{count} hata nedeniyle bu %{resource} kaydedilemedi:'

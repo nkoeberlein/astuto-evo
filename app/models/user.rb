@@ -16,7 +16,7 @@ class User < ApplicationRecord
   has_many :changelog_entries, dependent: :nullify
 
   enum :role, [:user, :moderator, :admin, :owner]
-  # pending_approval: signed up while Site settings › General › Approve new accounts is on (#362)
+  # pending_approval: signed up while Site settings › Access and privacy › Approve new accounts is on (#362)
   enum :status, [:active, :blocked, :deleted, :pending_approval]
 
   enum :recap_notification_frequency, [:never, :daily, :weekly, :monthly]

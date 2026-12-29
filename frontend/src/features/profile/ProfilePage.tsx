@@ -16,6 +16,7 @@ import {
 } from '@/features/site-settings/fields'
 import { useI18n } from '@/lib/i18n'
 import { projectDocsUrl } from '@/lib/project'
+import { cn, textLink } from '@/lib/utils'
 import { TwoFactorSection } from './TwoFactorSection'
 
 // Profile settings (legacy: /users/edit)
@@ -25,9 +26,7 @@ export function ProfilePage() {
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
-      <h1 className="text-2xl font-semibold tracking-tight">
-        {t('common.forms.auth.profile_settings')}
-      </h1>
+      <h1 className="text-2xl font-semibold">{t('common.forms.auth.profile_settings')}</h1>
       {!profile.hasSetPassword && <SetPasswordHint email={profile.email} />}
       <AccountSection key={`account-${profile.email}-${profile.fullName}`} profile={profile} />
       <NotificationsSection profile={profile} />
@@ -206,7 +205,7 @@ function ApiKeySection({ current }: { current: string | null }) {
         href={projectDocsUrl('api.md')}
         target="_blank"
         rel="noopener"
-        className="text-sm text-primary underline-offset-4 hover:underline"
+        className={cn('text-sm', textLink)}
       >
         {t('common.forms.api_key.api_key_learn_more')}
       </a>

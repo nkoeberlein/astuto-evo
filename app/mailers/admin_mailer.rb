@@ -1,6 +1,6 @@
 # Emails for administrators of a feedback space
 class AdminMailer < ApplicationMailer
-  # Site settings › General › "Send test email": checks the email configuration
+  # Site settings › Emails › "Send test email": checks the email configuration
   def test_email(user:)
     Current.tenant = user.tenant
     @user = user

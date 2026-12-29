@@ -1,5 +1,6 @@
 module Api::App::V1::SiteSettings
-  # Site settings › General and › Appearance (custom CSS) (legacy: /site_settings/general and
+  # Site settings › General, Header and navigation, Board display, Access and privacy, Moderation,
+  # Emails and Appearance (custom CSS), all on one record (legacy: /site_settings/general and
   # /site_settings/appearance, saved via PATCH /tenants/:id).
   # Admins only; the writable fields come from TenantPolicy and TenantSettingPolicy.
   class GeneralController < Api::App::BaseController

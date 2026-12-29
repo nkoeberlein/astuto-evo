@@ -1,4 +1,4 @@
-import { EvoBadge, EvoLogo } from '@/components/EvoLogo'
+import { EvoLogo } from '@/components/EvoLogo'
 import { useI18n } from '@/lib/i18n'
 import { PROJECT_NAME, PROJECT_REPOSITORY_URL } from '@/lib/project'
 
@@ -11,13 +11,12 @@ export function SiteFooter({ showPoweredBy }: { showPoweredBy: boolean }) {
         href={PROJECT_REPOSITORY_URL}
         target="_blank"
         rel="noreferrer"
-        className="inline-flex items-center gap-1.5 hover:text-foreground hover:underline"
+        className="inline-flex items-center gap-1.5 underline-offset-4 transition-colors hover:text-foreground hover:underline"
       >
         <EvoLogo className="size-4" />
         <span>
           {t('common.powered_by')} {PROJECT_NAME}
         </span>
-        <EvoBadge className="px-1.5 py-0 text-[9px]" />
       </a>
     </footer>
   )

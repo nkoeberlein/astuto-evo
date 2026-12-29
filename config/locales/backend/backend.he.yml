@@ -1,0 +1,313 @@
+he:
+  widget:
+    errors:
+      disabled: 'הווידג׳ט אינו מופעל.'
+      invalid_token: 'אסימון המבקר אינו תקין או שפג תוקפו.'
+      linked_elsewhere: 'כתובת האימייל הזו שייכת לחשבון אחר.'
+      no_account: 'אין חשבון למבקר הזה.'
+      staff_account: 'מודרטורים ומנהלי מערכת מתחברים באתר המשוב, לא דרך הווידג׳ט.'
+      blocked: 'החשבון הזה חסום.'
+  webhook_templates:
+    new_post: 'משוב חדש ב-%{board}: %{post}'
+    new_post_pending_approval: 'משוב שממתין לאישור ב-%{board}: %{post}'
+    delete_post: 'פוסט #%{id} נמחק'
+    post_status_change: 'הסטטוס של %{post} הוא עכשיו: %{status}'
+    new_comment: '%{author} הגיב/ה על %{post}'
+    new_vote: '%{author} הצביע/ה עבור %{post}'
+    new_user: 'משתמש חדש: %{user}'
+    open: 'פתיחה'
+  errors:
+    unknown: 'אירעה שגיאה לא ידועה'
+    unauthorized: 'אין לך הרשאה'
+    email_domain_not_allowed: 'אי אפשר להירשם עם כתובת האימייל שהוזנה'
+    not_logged_in: 'צריך להתחבר כדי לגשת לדף הזה'
+    not_enough_privileges: 'אין לך הרשאות לגשת לדף הזה'
+    user_blocked_or_deleted: 'אין לך גישה לחשבון כי הוא נחסם או נמחק.'
+    user_pending_approval: 'החשבון שלך ממתין לאישור של מנהל מערכת. תקבל/י אימייל כשתוכל/י להתחבר.'
+    o_auth_login_error: 'אירעה שגיאה בהתחברות עם %{name}. פנו למנהל האתר או נסו ספק אחר.'
+    board:
+      update_order: 'אירעה שגיאה בשינוי סדר הלוחות'
+    post_status:
+      update_order: 'אירעה שגיאה בשינוי סדר הסטטוסים'
+  defaults:
+    user_full_name: 'משתמש אנונימי'
+    deleted_user_full_name: 'משתמש שנמחק'
+  mailers:
+    admin:
+      test_email:
+        subject: '[%{site_name}] אימייל בדיקה'
+        body: 'אימייל הבדיקה הזה מ-%{site_name} הגיע, כלומר שליחת אימיילים עובדת.'
+        details: 'נשלח עם %{delivery_method} מאת %{from}.'
+      user_pending_approval:
+        subject: '[%{site_name}] חשבון חדש ממתין לאישור: %{name}'
+        body_html: '<strong>%{name}</strong> (%{email}) נרשם/ה וממתין/ה לאישורך.'
+        review: 'בדיקה בניהול תוכן › משתמשים'
+    devise:
+      welcome_greeting: 'ברוכים הבאים ל-%{site_name}, %{email}!'
+      opening_greeting: 'שלום %{email}!'
+      confirmation_instructions:
+        body: 'אפשר לאמת את האימייל של החשבון דרך הקישור שלמטה:'
+        action: 'אימות החשבון שלי'
+      email_changed:
+        body: 'אנחנו פונים אליך כדי להודיע שהאימייל שלך משתנה ל-%{email}.'
+        body2: 'אנחנו פונים אליך כדי להודיע שהאימייל שלך שונה ל-%{email}.'
+      password_change:
+        body: 'אנחנו פונים אליך כדי להודיע שהסיסמה שלך שונתה.'
+      reset_password:
+        body: 'מישהו ביקש קישור לשינוי הסיסמה שלך. אפשר לעשות זאת דרך הקישור שלמטה.'
+        body2: 'אם לא ביקשת זאת, אפשר להתעלם מהאימייל הזה.'
+        body3: 'הסיסמה לא תשתנה עד שתפתח/י את הקישור שלמעלה ותיצור/י סיסמה חדשה.'
+        action: 'שינוי הסיסמה שלי'
+    user:
+      opening_greeting: 'שלום %{name}!'
+      closing_greeting: 'יום נפלא!'
+      learn_more: 'לחצו כאן למידע נוסף'
+      unsubscribe_from_post_html: 'מפריע לך? אפשר לכבות את ההתראות על הפוסט הזה %{href}'
+      unsubscribe_from_site_html: 'מפריע לך? אפשר לכבות את כל ההתראות %{href}'
+      unsubscribe_link: 'כאן'
+      notify_post_owner:
+        subject: '[%{site_name}] תגובה חדשה על "%{post}"'
+        body_html: 'יש תגובה חדשה של <b>%{user}</b> על הפוסט שלך <b>%{post}</b>'
+      notify_comment_owner:
+        subject: '[%{site_name}] תשובה חדשה לתגובה שלך בפוסט "%{post}"'
+        body_html: 'יש תשובה חדשה של <b>%{user}</b> לתגובה שלך בפוסט <b>%{post}</b>'
+      notify_follower_of_post_update:
+        subject: '[%{site_name}] עדכון חדש לפוסט "%{post}"'
+        body_html: 'יש עדכון חדש בפוסט שאת/ה עוקב/ת אחריו <b>%{post}</b>'
+      notify_follower_of_post_status_change:
+        subject: '[%{site_name}] שינוי סטטוס בפוסט "%{post}"'
+        body_html: 'הסטטוס של הפוסט שאת/ה עוקב/ת אחריו השתנה <b>%{post}</b>'
+      notify_follower_of_changelog_entry:
+        subject: '[%{site_name}] חדש ביומן השינויים: %{title}'
+        body_html: 'ביומן השינויים יש רשומה חדשה, <strong>%{title}</strong>. היא מממשת משוב שאת/ה עוקב/ת אחריו'
+        read_entry: 'קריאת יומן השינויים'
+      account_approved:
+        subject: '[%{site_name}] החשבון שלך אושר'
+        body_html: 'מנהל מערכת אישר את החשבון שלך. אפשר להתחבר עכשיו.'
+        sign_in: 'התחברות'
+      recap:
+        subject: '[%{site_name}] סיכום פעילות במרחב המשוב (%{frequency})'
+        body_html: 'הנה סיכום הפעילות במרחב המשוב שלך (%{frequency})'
+        published_posts_count_html: 'משוב חדש שפורסם: %{count}'
+        pending_posts_count_html: 'משוב חדש שממתין לאישור: %{count}'
+        status_changes_title: 'שינויי סטטוס בפוסטים שאת/ה עוקב/ת אחריהם'
+        no_status: 'ללא סטטוס'
+        top_posts_title: 'הכי הרבה הצבעות בתקופה הזו'
+        period_votes:
+          one: 'הצבעה חדשה אחת'
+          other: '%{count} הצבעות חדשות'
+        more_posts: 'ועוד %{count}'
+  activerecord:
+    models:
+      board:
+        one: 'לוח'
+        other: 'לוחות'
+      comment:
+        one: 'תגובה'
+        other: 'תגובות'
+      like:
+        one: 'הצבעה'
+        other: 'הצבעות'
+      o_auth:
+        one: 'OAuth'
+        other: 'OAuth'
+      post_status:
+        one: 'סטטוס'
+        other: 'סטטוסים'
+      post:
+        one: 'פוסט'
+        other: 'פוסטים'
+      user:
+        one: 'משתמש'
+        other: 'משתמשים'
+      webhook:
+        one: 'Webhook'
+        other: 'Webhooks'
+    attributes:
+      ldap_config:
+        enabled: 'שימוש בהתחברות LDAP'
+        label: 'שם החשבון בדף ההתחברות'
+        host: 'שרת'
+        port: 'פורט'
+        encryption: 'הצפנה'
+        verify_certificate: 'בדיקת אישור השרת'
+        base_dn: 'Base DN'
+        bind_dn: 'חשבון שירות (bind DN)'
+        bind_password: 'הסיסמה של חשבון השירות'
+        user_filter: 'מסנן משתמשים'
+        email_attribute: 'התכונה עם כתובת האימייל'
+        name_attribute: 'התכונה עם השם'
+        auto_create_users: 'יצירת חשבון בהתחברות הראשונה'
+      saml_config:
+        enabled: 'שימוש בהתחברות אחודה SAML'
+        label: 'טקסט הכפתור'
+        idp_entity_id: 'Entity ID של ספק הזהויות (issuer)'
+        idp_sso_url: 'כתובת ההתחברות האחודה של ספק הזהויות'
+        idp_cert: 'אישור החתימה של ספק הזהויות'
+        email_attribute: 'התכונה עם כתובת האימייל'
+        name_attribute: 'התכונה עם השם'
+        auto_create_users: 'יצירת חשבון בהתחברות הראשונה'
+      board:
+        visibility: 'נראות'
+        name: 'שם'
+        description: 'תיאור'
+        order: 'סדר'
+      comment:
+        body: 'תוכן'
+        is_post_update: 'עדכון לפוסט'
+        user_id: 'כותב'
+        post_id: 'פוסט'
+        parent_id: 'תגובת אב'
+      follow:
+        user_id: 'משתמש'
+        post_id: 'פוסט'
+      like:
+        user_id: 'משתמש'
+        post_id: 'פוסט'
+      o_auth:
+        name: 'שם'
+        logo: 'לוגו'
+        is_enabled: 'מופעל'
+        client_id: 'Client ID'
+        client_secret: 'Client secret'
+        authorize_url: 'כתובת הרשאה'
+        token_url: 'כתובת אסימון'
+        profile_url: 'כתובת פרופיל'
+        scope: 'Scope'
+        json_user_name_path: 'נתיב JSON לשם המשתמש'
+        json_user_email_path: 'נתיב JSON לאימייל המשתמש'
+      post_status:
+        name: 'שם'
+        color: 'צבע'
+        order: 'סדר'
+        show_in_roadmap: 'הצגה במפת הדרכים'
+      post:
+        title: 'כותרת'
+        description: 'תיאור'
+        approval_status: 'סטטוס אישור'
+        approval_status_approved: 'אושר'
+        approval_status_pending: 'ממתין לאישור'
+        approval_status_rejected: 'נדחה'
+        board_id: 'הלוח של הפוסט'
+        user_id: 'כותב הפוסט'
+        post_status_id: 'סטטוס הפוסט'
+      tenant:
+        site_name: 'שם האתר'
+        site_logo: 'לוגו האתר'
+        site_favicon: 'כתובת ה-Favicon'
+        subdomain: 'תת-דומיין'
+        locale: 'שפה'
+        custom_domain: 'דומיין מותאם אישית'
+      tenant_setting:
+        brand_display: 'תצוגה'
+        use_browser_locale: 'שימוש בשפת הדפדפן'
+        is_private: 'אתר פרטי'
+        use_gravatar: 'הצגת תמונות פרופיל מ-Gravatar'
+        require_two_factor_for_staff: 'חיוב אימות דו-שלבי למנהלי מערכת ולמודרטורים'
+        email_registration_policy: 'מדיניות הרשמה באימייל'
+        allowed_email_domains: 'דומיינים מותרים של אימייל'
+        allow_anonymous_feedback: 'התרת משוב אנונימי'
+        feedback_approval_policy: 'מדיניות אישור משוב'
+        require_user_approval: 'אישור חשבונות חדשים'
+        trusted_after_posts: 'מהימן אחרי פוסטים מאושרים'
+        show_vote_count: 'הצגת מספר ההצבעות למשתמשים'
+        show_vote_button_in_board: 'הצגת כפתורי הצבעה בדף הלוח'
+        hide_unused_statuses_in_filter_by_status: 'הסתרת סטטוסים שלא בשימוש בסינון לפי סטטוס'
+        show_powered_by: 'הצגת "Powered by Astuto Evolution"'
+        root_board_id: 'דף הבית'
+        logo_links_to: 'הלוגו מקשר אל'
+        logo_custom_url: 'כתובת מותאמת אישית ללוגו'
+        show_roadmap_in_header: 'הצגת קישור למפת הדרכים בכותרת העליונה'
+        collapse_boards_in_header: 'כיווץ הלוחות בכותרת העליונה'
+        roadmap_enabled: 'הפעלת מפת הדרכים'
+        default_post_sorting: 'מיון ברירת מחדל של פוסטים'
+        custom_links: 'קישורים מותאמים אישית בכותרת העליונה'
+        login_only_with_oauth: 'הצגת התחברות OAuth בלבד'
+        mail_logo_size: 'גודל הלוגו באימיילים'
+        custom_css: 'CSS מותאם אישית'
+      user:
+        email: 'אימייל'
+        full_name: 'שם מלא'
+        password: 'סיסמה'
+        password_confirmation: 'אימות סיסמה'
+        role: 'תפקיד'
+        notifications_enabled: 'התראות מופעלות'
+        recap_notification_frequency: 'תדירות אימייל הסיכום'
+      webhook:
+        name: 'שם'
+        description: 'תיאור'
+        is_enabled: 'מופעל'
+        trigger: 'טריגר'
+        url: 'כתובת URL'
+        http_body: 'גוף בקשת ה-HTTP'
+        http_method: 'שיטת HTTP'
+        http_headers: 'כותרות בקשת ה-HTTP'
+    errors:
+      messages:
+        invalid: 'אינו תקין'
+        required: 'הוא חובה'
+        blank: 'לא יכול להיות ריק'
+        taken: 'כבר בשימוש'
+        too_short: 'קצר מדי (לפחות %{count} תווים)'
+        too_long: 'ארוך מדי (לכל היותר %{count} תווים)'
+  instance_admin:
+    title: 'ניהול המופע'
+    tenants:
+      title: 'מרחבי משוב'
+      new: 'מרחב משוב חדש'
+      create: 'יצירת מרחב משוב'
+      site_name: 'שם'
+      subdomain: 'תת-דומיין'
+      subdomain_hint: 'אותיות, ספרות ומקפים. הכתובת תהיה <subdomain>.%{host}.'
+      owner_email: 'האימייל של הבעלים'
+      owner_name: 'השם של הבעלים'
+      locale: 'שפה'
+      address: 'כתובת'
+      status: 'סטטוס'
+      users: 'משתמשים'
+      posts: 'פוסטים'
+      created: 'נוצר'
+      actions: 'פעולות'
+      edit: 'עריכה'
+      save: 'שמירה'
+      back: 'חזרה לרשימה'
+      block: 'חסימה'
+      unblock: 'ביטול חסימה'
+      empty: 'אין עדיין מרחבי משוב.'
+      statuses:
+        active: 'פעיל'
+        pending: 'ממתין'
+        blocked: 'חסום'
+      custom_domain: 'דומיין מותאם אישית'
+      custom_domain_hint: 'לא חובה. קודם הוסיפו רשומת CNAME שמפנה את הדומיין אל %{target}. השאירו ריק כדי להסיר אותו.'
+      created_title: '%{site_name} מוכן'
+      owner_credentials: 'פרטי ההתחברות של הבעלים. הסיסמה מוצגת רק עכשיו:'
+      password_hint: 'שלחו אותה לבעלים בערוץ בטוח ובקשו לשנות אותה אחרי ההתחברות הראשונה.'
+      updated: '%{subdomain} נשמר.'
+      blocked: '%{subdomain} נחסם. הדפים שלו מציגים הודעה; הנתונים נשמרים.'
+      unblocked: '%{subdomain} פעיל שוב.'
+      deleted: '%{subdomain} וכל הנתונים שלו נמחקו.'
+      delete_title: 'מחיקת מרחב המשוב'
+      delete_warning: 'מוחק את הלוחות, הפוסטים, התגובות, ההצבעות, המשתמשים, ה-Webhooks וההגדרות של מרחב המשוב הזה. אי אפשר לבטל את הפעולה. כדי לשמור את הנתונים, חסמו אותו במקום.'
+      confirm_label: 'הקלידו "%{subdomain}" לאישור'
+      confirm_mismatch: 'התת-דומיין לא תאם. שום דבר לא נמחק.'
+      delete: 'מחיקה לצמיתות'
+  pending_tenant:
+    title: 'אמתו את כתובת האימייל'
+    body: 'בדקו את תיבת הדואר הנכנס (ואת תיקיית הספאם) ולחצו על קישור ההפעלה.'
+    help: 'צריכים עזרה? פנו למנהל המופע הזה.'
+  two_factor:
+    invalid_code: 'הקוד אינו תקין. השתמשו בקוד הנוכחי מאפליקציית האימות או בקוד גיבוי שלא נוצל.'
+    login_expired: 'ההתחברות ארכה זמן רב מדי. הזינו שוב את האימייל והסיסמה.'
+    setup_required: 'מרחב המשוב הזה דורש אימות דו-שלבי ממנהלי מערכת וממודרטורים. הגדירו אותו קודם בהגדרות הפרופיל.'
+    already_enabled: 'האימות הדו-שלבי כבר מופעל.'
+    not_enabled: 'האימות הדו-שלבי כבוי.'
+  saml:
+    metadata_invalid: 'אלה אינם מטא-נתונים של ספק זהויות SAML (‏XML עם SingleSignOnService).'
+  ldap:
+    invalid_login: 'שם משתמש או סיסמה שגויים עבור %{label}.'
+    not_found: 'לא נמצאה רשומה ייחודית לשם המשתמש הזה. בדקו את ה-Base DN ואת מסנן המשתמשים.'
+  post:
+    merge:
+      same_post: 'אי אפשר למזג פוסט לתוך עצמו.'
+      already_merged: 'אחד הפוסטים כבר מוזג.'

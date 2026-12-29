@@ -61,4 +61,4 @@ ja:
       not_found: 'は見つかりませんでした。'
       not_locked: 'はロックされていません。'
       not_saved:
-        other: '%{count} errors prohibited this %{resource} from being saved:'
+        other: '%{count} 件のエラーにより、この %{resource} を保存できません:'

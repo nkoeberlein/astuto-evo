@@ -18,8 +18,10 @@ import {
 } from '@/components/ui/select'
 import { Textarea } from '@/components/ui/textarea'
 import { useLoginRedirect } from '@/features/auth/redirect'
+import { StatusDot } from '@/features/posts/StatusBadge'
 import { useI18n } from '@/lib/i18n'
 import { isModerator } from '@/lib/roles'
+import { cn, textLink } from '@/lib/utils'
 
 type Props = { board: Board; session: Session }
 
@@ -152,7 +154,7 @@ function PostForm(props: Props & { onClose: (pending: boolean) => void }) {
                       <Link
                         to="/posts/$postSlug"
                         params={{ postSlug: item.slug }}
-                        className="truncate text-primary hover:underline"
+                        className={cn('truncate', textLink)}
                       >
                         {item.title}
                       </Link>
@@ -186,10 +188,7 @@ function PostForm(props: Props & { onClose: (pending: boolean) => void }) {
                   {statuses.map((status) => (
                     <SelectItem key={status.id} value={String(status.id)}>
                       <span className="flex items-center gap-2">
-                        <span
-                          className="size-2.5 rounded-full"
-                          style={{ backgroundColor: status.color }}
-                        />
+                        <StatusDot color={status.color} />
                         {status.name}
                       </span>
                     </SelectItem>

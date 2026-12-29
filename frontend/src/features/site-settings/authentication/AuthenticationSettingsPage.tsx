@@ -10,8 +10,9 @@ import { Button } from '@/components/ui/button'
 import { Checkbox } from '@/components/ui/checkbox'
 import { useI18n } from '@/lib/i18n'
 import { projectDocsUrl } from '@/lib/project'
-import { CheckboxField, SelectField, SettingsSection, TextField } from './fields'
-import { HeaderRows } from './HeaderRows'
+import { cn, textLink } from '@/lib/utils'
+import { CheckboxField, SelectField, SettingsSection, TextField } from '../fields'
+import { HeaderRows } from '../HeaderRows'
 import { LdapSection } from './LdapSection'
 import { SamlSection } from './SamlSection'
 
@@ -21,9 +22,7 @@ export function AuthenticationSettingsPage() {
   const { t } = useI18n()
   return (
     <div className="space-y-6">
-      <h2 className="text-xl font-semibold tracking-tight">
-        {t('site_settings.authentication.title')}
-      </h2>
+      <h2 className="text-xl font-semibold">{t('site_settings.authentication.title')}</h2>
       <EmailRegistrationSection />
       <OAuthSection />
       <SamlSection />
@@ -117,7 +116,7 @@ function OAuthSection() {
         href={projectDocsUrl('sso.md')}
         target="_blank"
         rel="noopener"
-        className="inline-flex items-center gap-1.5 text-sm text-primary underline-offset-4 hover:underline"
+        className={cn('inline-flex items-center gap-1.5 text-sm', textLink)}
       >
         <BookOpen className="size-4" aria-hidden />
         {t('site_settings.authentication.learn_more')}

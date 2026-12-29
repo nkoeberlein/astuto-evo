@@ -27,7 +27,7 @@ export function OAuthButtons({
       {showDivider && (
         <div className="relative flex items-center py-1">
           <div className="grow border-t border-border/70" />
-          <span className="mx-3 shrink-0 text-xs font-medium uppercase tracking-wider text-muted-foreground">
+          <span className="mx-3 shrink-0 text-xs text-muted-foreground">
             {t('common.words.or')}
           </span>
           <div className="grow border-t border-border/70" />

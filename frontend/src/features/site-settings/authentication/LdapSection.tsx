@@ -6,7 +6,7 @@ import { ldapSettingsQuery } from '@/api/queries'
 import { FormError } from '@/components/FormError'
 import { Button } from '@/components/ui/button'
 import { useI18n } from '@/lib/i18n'
-import { CheckboxField, SelectField, SettingsSection, TextField } from './fields'
+import { CheckboxField, SelectField, SettingsSection, TextField } from '../fields'
 
 type Encryption = LdapSettings['encryption']
 

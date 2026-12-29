@@ -11,6 +11,7 @@ import { Textarea } from '@/components/ui/textarea'
 import { escapeCustomCss } from '@/lib/custom-css'
 import { useI18n } from '@/lib/i18n'
 import { projectDocsUrl } from '@/lib/project'
+import { cn, textLink } from '@/lib/utils'
 
 // Site settings › Appearance (legacy: /site_settings/appearance): custom CSS with live preview
 export function AppearanceSettingsPage() {
@@ -37,14 +38,12 @@ export function AppearanceSettingsPage() {
       {/* Preview: comes after the saved CSS of the layout, so the draft wins */}
       {dirty && <style data-astuto-custom-css-preview>{escapeCustomCss(css)}</style>}
 
-      <h2 className="text-xl font-semibold tracking-tight">
-        {t('site_settings.appearance.title')}
-      </h2>
+      <h2 className="text-xl font-semibold">{t('site_settings.appearance.title')}</h2>
       <a
         href={projectDocsUrl('appearance.md')}
         target="_blank"
         rel="noopener"
-        className="inline-flex items-center gap-1.5 text-sm text-primary underline-offset-4 hover:underline"
+        className={cn('inline-flex items-center gap-1.5 text-sm', textLink)}
       >
         <BookOpen className="size-4" aria-hidden />
         {t('site_settings.appearance.learn_more')}

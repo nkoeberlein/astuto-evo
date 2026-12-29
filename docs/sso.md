@@ -8,7 +8,7 @@ Besides email and password, people can sign in through:
   Authentication › SAML single sign-on, described below
 - **LDAP / Active Directory**: login name and password of the company directory, described below
 
-**Log in only with OAuth or SAML** (Site settings › General) hides the email and password form.
+**Log in only with OAuth or SAML** (Site settings › Access and privacy) hides the email and password form.
 Accounts with two-factor authentication still enter their code after the provider
 ([two-factor-authentication.md](two-factor-authentication.md)).
 

@@ -29,21 +29,19 @@ export function SiteHeader({ session, boards }: { session: Session; boards: Boar
   )
 
   return (
-    <header className="sticky top-0 z-30 border-b bg-card/85 shadow-2xs backdrop-blur-md">
+    <header className="sticky top-0 z-30 border-b bg-card">
       <div className="flex w-full flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-3 sm:px-6 lg:px-10">
         {tenant.settings.logoLinksTo === 'nothing' ? (
-          <span className="flex items-center gap-2.5 font-semibold tracking-tight">
-            {brandContent}
-          </span>
+          <span className="flex items-center gap-2.5 font-semibold">{brandContent}</span>
         ) : tenant.settings.logoLinksTo === 'custom_url' && tenant.settings.logoCustomUrl ? (
           <a
             href={tenant.settings.logoCustomUrl}
-            className="flex items-center gap-2.5 font-semibold tracking-tight"
+            className="flex items-center gap-2.5 font-semibold"
           >
             {brandContent}
           </a>
         ) : (
-          <Link to="/" className="flex items-center gap-2.5 font-semibold tracking-tight">
+          <Link to="/" className="flex items-center gap-2.5 font-semibold">
             {brandContent}
           </Link>
         )}
@@ -84,7 +82,7 @@ export function SiteHeader({ session, boards }: { session: Session; boards: Boar
                 className: 'bg-primary/10 text-primary font-semibold ring-1 ring-primary/20',
               }}
             >
-              {board.name}
+              <bdi>{board.name}</bdi>
             </Link>
           ))}
           {tenant.settings.customLinks.map((link) => (

@@ -39,31 +39,45 @@ settings depend on it.
   update and adjust selectors in Site settings › Appearance; the preview there shows the
   result before saving.
 
-## PostgreSQL 14 → 19
+## From 2.0.0 pre-releases (alpha, beta) to 2.0.0
 
-PostgreSQL 14 reaches end of life on 2026-11-12. Major versions cannot read each
-other's data directories, so the data has to be dumped and restored once.
+The database is migrated automatically when the container starts (new column
+`changelog_entries.external_id`). Nothing else is required; worth a look:
 
-PostgreSQL 19 is planned for 2026-11-19. If you do not want to wait, use
-`postgres:18-trixie` (supported until 2030) with the same steps; moving from 18
-to 19 later works the same way.
+- **PostgreSQL 19** is the tested version now; 18 keeps working. Moving to 19 needs a dump and
+  restore, see the next section.
+- **Site settings › General** is split into smaller pages (General, Header and navigation,
+  Emails, Board display, Access and privacy, Moderation). `/site_settings/general` still
+  exists; bookmarks to it open the first of them.
+- **Custom CSS:** the interface font is now IBM Plex Sans, statuses are a dot with their name
+  instead of a filled badge, and text links use the text color. Check custom CSS that styled
+  these; `--font-sans` sets another font (docs/appearance.md).
+
+## PostgreSQL 14 or 18 → 19
+
+PostgreSQL 14 reached end of life on 2026-11-12; PostgreSQL 19 is out and is what
+Astuto Evolution is tested against. Major versions cannot read each other's data
+directories, so the data has to be dumped and restored once. The same steps work
+from 14 and from 18 (18 stays supported until 2030, so moving on from it is not urgent).
 
 Two things change in the `docker-compose.yml`:
 
-- the image: `postgres:14.5` → `postgres:19-trixie`
-- the volume mount: Postgres ≥ 18 stores its data in `/var/lib/postgresql/<major>/docker`,
-  so mount the volume at `/var/lib/postgresql` (not `/var/lib/postgresql/data`)
-  and use a **new** volume name, so the old data stays untouched as a fallback.
+- the image: `postgres:14.5` (or `postgres:18-trixie`) → `postgres:19-trixie`
+- the volume: use a **new** volume name, so the old data stays untouched as a fallback.
+  This is required, not just careful: the image refuses to start when the volume
+  holds data of another major version. Postgres ≥ 18 stores its data in
+  `/var/lib/postgresql/<major>/docker`, so mount the volume at `/var/lib/postgresql`
+  (not `/var/lib/postgresql/data`).
 
 ```yaml
 services:
   db:
     image: postgres:19-trixie
     volumes:
-      - pgdata:/var/lib/postgresql
+      - pgdata19:/var/lib/postgresql
 
 volumes:
-  pgdata:
+  pgdata19:
 ```
 
 ### Steps
@@ -80,9 +94,12 @@ Replace `astuto` with your `POSTGRES_USER`.
 4. Stop the old stack:
    `docker compose down`
 5. Edit `docker-compose.yml` as shown above.
-6. Start only the new database and wait until it accepts connections:
+6. Start only the new database and wait until it has finished setting itself up:
    `docker compose up -d db`
-   `docker compose exec db pg_isready -U astuto`
+   `docker compose logs db | grep "init process complete"`
+   Repeat the second command until it prints a line (a few seconds). Do not rely on
+   `pg_isready` alone here: during the first start a temporary server answers it and
+   shuts down again right after.
 7. Restore the dump:
    `docker compose exec -T db psql -U astuto -d postgres < astuto-backup.sql`
    The errors `role "astuto" already exists` and `database "astuto" already exists`
@@ -90,7 +107,7 @@ Replace `astuto` with your `POSTGRES_USER`.
 8. Start the app:
    `docker compose up -d`
 9. Log in and check boards, posts and users. Once everything looks right, remove
-   the old volume (`docker volume ls`, then `docker volume rm <project>_dbdata`).
+   the old volume (`docker volume ls`, then `docker volume rm <project>_<old volume>`).
    Keep `astuto-backup.sql` somewhere safe.
 
 ### Rollback

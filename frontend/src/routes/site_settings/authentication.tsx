@@ -6,7 +6,7 @@ import {
   samlSettingsQuery,
 } from '@/api/queries'
 import { ErrorView } from '@/features/layout/ErrorView'
-import { AuthenticationSettingsPage } from '@/features/site-settings/AuthenticationSettingsPage'
+import { AuthenticationSettingsPage } from '@/features/site-settings/authentication/AuthenticationSettingsPage'
 import { requireAdmin } from '@/features/site-settings/route'
 import { SiteSettingsLayout } from '@/features/site-settings/SiteSettingsLayout'
 

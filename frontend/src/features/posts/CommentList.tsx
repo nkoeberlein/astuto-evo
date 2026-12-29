@@ -134,7 +134,7 @@ function CommentItem({
             <Button
               variant="link"
               size="sm"
-              className="h-auto p-0 text-xs"
+              className="h-auto p-0 text-xs text-muted-foreground hover:text-foreground"
               onClick={() => setReplying(true)}
             >
               {t('post.comments.reply_button')}
