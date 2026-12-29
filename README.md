@@ -107,6 +107,7 @@ Guides in this repository:
 - [Feedback widget for your own site, with visitor sign-in](docs/widget.md)
 - [MCP server and AI features](docs/mcp-and-ai.md)
 - [Single sign-on: OAuth (provider settings), SAML and LDAP](docs/sso.md)
+- [Who can sign up and post: private spaces, email domains, approvals, invitations](docs/access-control.md)
 - [Account lockout](docs/account-lockout.md) and [two-factor authentication](docs/two-factor-authentication.md)
 - [Privacy and GDPR: stored data, export, deletion, retention](docs/privacy.md)
 - [AGPL in companies: FAQ](docs/agpl-faq.md)

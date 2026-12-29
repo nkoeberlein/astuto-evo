@@ -217,7 +217,7 @@ Recommendation (roadmap.md section 3): a separate frontend with React 19 + TS 7 
 - [x] Tags for posts (#171): Site Settings › Tags (name, colour, order), moderators assign them on the post page (audit `post.tag_ids`), shown in lists and on the post page, board filter `?tag=`, merging takes the tags along; the REST API and MCP deliver tags as well
 - [x] Private boards (#414): visibility per board (everyone / logged-in only / moderators and admins only), central via `Board.visible_to` and `Post.on_boards_visible_to`: boards, posts, comments, votes, roadmap, my feedback, changelog entries, feeds, sitemap, page title, recap and notification mails; `spec/requests/private_boards_spec.rb`
 - [x] Admin approval of new users (#362): the setting "approve new accounts", status `pending_approval` for sign-ups by email/OAuth (invitations, SAML, LDAP, widget stay automatic), email to the admins, "approve" in Moderation › Users, email to the person
-- [ ] Own sign-up requirements (#30): scope unclear, decision needed
+- [x] Own sign-up requirements (#30): decided as covered by existing settings (private space, email domains, account approval, invitations, SSO, widget sign-in with a signed token); recipes in docs/access-control.md. No call to an outside server during sign-up
 - [ ] Import/export (#368)
 - [ ] Sort the roadmap by drag-and-drop (#473)
 - [ ] Votes on comments (#408), downvotes (#421), a vote limit per month (#422); question downvotes before implementing one, reactions and budget voting are deliberately excluded (roadmap.md §1)
