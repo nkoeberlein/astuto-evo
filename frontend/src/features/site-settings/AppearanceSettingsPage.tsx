@@ -38,9 +38,7 @@ export function AppearanceSettingsPage() {
       {/* Preview: comes after the saved CSS of the layout, so the draft wins */}
       {dirty && <style data-astuto-custom-css-preview>{escapeCustomCss(css)}</style>}
 
-      <h2 className="text-xl font-semibold tracking-tight">
-        {t('site_settings.appearance.title')}
-      </h2>
+      <h2 className="text-xl font-semibold">{t('site_settings.appearance.title')}</h2>
       <a
         href={projectDocsUrl('appearance.md')}
         target="_blank"

@@ -51,7 +51,7 @@ export function WebhooksSettingsPage() {
 
   return (
     <div className="space-y-4">
-      <h2 className="text-xl font-semibold tracking-tight">{t('site_settings.webhooks.title')}</h2>
+      <h2 className="text-xl font-semibold">{t('site_settings.webhooks.title')}</h2>
       <a
         href={projectDocsUrl('webhooks.md')}
         target="_blank"

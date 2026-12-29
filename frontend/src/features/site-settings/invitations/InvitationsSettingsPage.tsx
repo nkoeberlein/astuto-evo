@@ -24,9 +24,7 @@ export function InvitationsSettingsPage() {
   const { t } = useI18n()
   return (
     <div className="space-y-6">
-      <h2 className="text-xl font-semibold tracking-tight">
-        {t('site_settings.menu.invitations')}
-      </h2>
+      <h2 className="text-xl font-semibold">{t('site_settings.menu.invitations')}</h2>
       <NewInvitations />
       <PastInvitations />
     </div>

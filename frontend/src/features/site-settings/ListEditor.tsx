@@ -38,7 +38,7 @@ export function ListEditor<T extends { id: number }, Draft>(props: Props<T, Draf
 
   return (
     <div className="space-y-4">
-      <h2 className="text-xl font-semibold tracking-tight">{props.title}</h2>
+      <h2 className="text-xl font-semibold">{props.title}</h2>
       <FormError error={props.error} />
 
       {props.items.length === 0 ? (

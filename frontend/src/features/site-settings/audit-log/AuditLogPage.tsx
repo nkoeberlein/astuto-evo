@@ -19,9 +19,7 @@ export function AuditLogPage() {
   return (
     <div className="space-y-6">
       <div className="space-y-1">
-        <h2 className="text-xl font-semibold tracking-tight">
-          {t('site_settings.menu.audit_log')}
-        </h2>
+        <h2 className="text-xl font-semibold">{t('site_settings.menu.audit_log')}</h2>
         <p className="text-sm text-muted-foreground">{t('site_settings.audit_log.description')}</p>
       </div>
 

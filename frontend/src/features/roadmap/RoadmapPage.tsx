@@ -101,7 +101,7 @@ function RoadmapHeading(props: {
 
   return (
     <div className="flex flex-wrap items-center justify-between gap-3">
-      <h1 className="text-2xl font-semibold tracking-tight">{t('roadmap.title')}</h1>
+      <h1 className="text-2xl font-semibold">{t('roadmap.title')}</h1>
       <Select
         value={props.sortBy}
         onValueChange={(value) => props.onSortChange(value as RoadmapSortBy)}

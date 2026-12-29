@@ -33,9 +33,7 @@ export function ResendInstructionsPage({ kind }: { kind: 'confirmation' | 'unloc
   return (
     <div className="mx-auto w-full max-w-md py-8">
       <div className="rounded-xl border border-border/80 bg-card p-6 shadow-xs sm:p-8">
-        <h1 className="mb-6 text-center text-2xl font-semibold tracking-tight">
-          {t(TITLES[kind])}
-        </h1>
+        <h1 className="mb-6 text-center text-2xl font-semibold">{t(TITLES[kind])}</h1>
 
         {sentMessage ? (
           <p role="status" className="text-center text-sm text-foreground">

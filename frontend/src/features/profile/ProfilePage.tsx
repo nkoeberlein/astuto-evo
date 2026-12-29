@@ -26,9 +26,7 @@ export function ProfilePage() {
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
-      <h1 className="text-2xl font-semibold tracking-tight">
-        {t('common.forms.auth.profile_settings')}
-      </h1>
+      <h1 className="text-2xl font-semibold">{t('common.forms.auth.profile_settings')}</h1>
       {!profile.hasSetPassword && <SetPasswordHint email={profile.email} />}
       <AccountSection key={`account-${profile.email}-${profile.fullName}`} profile={profile} />
       <NotificationsSection profile={profile} />

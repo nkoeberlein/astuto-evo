@@ -12,7 +12,7 @@ export function SiteSettingsLayout({ children }: { children: ReactNode }) {
   return (
     <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-[13rem_1fr]">
       <nav aria-label={t('site_settings.menu.title')} className="min-w-0 space-y-4">
-        <h1 className="text-2xl font-semibold tracking-tight">{t('site_settings.menu.title')}</h1>
+        <h1 className="text-2xl font-semibold">{t('site_settings.menu.title')}</h1>
         {/* Small screens: one row that scrolls sideways; from md: groups with a heading */}
         <div className="-mx-1 flex gap-1 overflow-x-auto md:flex-col md:gap-5 md:overflow-visible">
           {SETTINGS_MENU.map((entry) => {

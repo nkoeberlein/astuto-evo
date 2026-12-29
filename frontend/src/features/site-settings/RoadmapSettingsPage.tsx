@@ -30,7 +30,7 @@ export function RoadmapSettingsPage() {
 
   return (
     <div className="space-y-6">
-      <h2 className="text-xl font-semibold tracking-tight">{t('site_settings.roadmap.title')}</h2>
+      <h2 className="text-xl font-semibold">{t('site_settings.roadmap.title')}</h2>
       {!session.tenant.settings.roadmapEnabled && (
         <p className="rounded-lg border border-dashed p-4 text-sm text-muted-foreground">
           {t('site_settings.general.roadmap_enabled_help')}{' '}

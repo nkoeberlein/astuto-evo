@@ -173,7 +173,7 @@ export function PostPage({ postSlug }: { postSlug: string }) {
               </form>
             ) : (
               <>
-                <h1 className="text-2xl font-semibold tracking-tight">
+                <h1 className="text-2xl font-semibold">
                   <bdi>{post.title}</bdi>
                 </h1>
                 <div className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground">

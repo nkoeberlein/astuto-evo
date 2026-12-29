@@ -31,7 +31,7 @@ export function MyFeedbackPage({ filter }: { filter: MyPostsFilter }) {
   return (
     <div className="mx-auto max-w-3xl space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-2xl font-semibold tracking-tight">{t('my_feedback.title')}</h1>
+        <h1 className="text-2xl font-semibold">{t('my_feedback.title')}</h1>
         <nav className="flex flex-wrap gap-1" aria-label={t('my_feedback.title')}>
           {MY_POSTS_FILTERS.map((option) => (
             <Link

@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "./fonts.css";
 
 /* Theme tokens (shadcn/ui). Dark mode follows the operating system. The surfaces stay close to
    neutral grey with a hint of warmth; the orange accent marks actions, the selection and own votes. */
@@ -46,6 +47,14 @@
     --input: oklch(1 0 0 / 15%);
     --ring: oklch(0.72 0.17 46);
   }
+}
+
+@theme {
+  --font-sans:
+    "IBM Plex Sans Variable", "IBM Plex Sans Arabic", "IBM Plex Sans Hebrew",
+    "IBM Plex Sans Devanagari", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Noto Color Emoji";
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 @theme inline {

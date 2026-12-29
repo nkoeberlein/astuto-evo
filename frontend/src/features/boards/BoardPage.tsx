@@ -37,7 +37,7 @@ export function BoardPage({ board, filters, onFiltersChange }: Props) {
     <div className="grid gap-6 lg:grid-cols-[360px_minmax(0,1fr)] lg:items-start lg:gap-8 xl:grid-cols-[400px_minmax(0,1fr)]">
       <aside className="space-y-5 lg:sticky lg:top-20">
         <div className="space-y-1.5 rounded-xl border bg-card p-5 shadow-2xs">
-          <h1 className="text-2xl font-semibold tracking-tight">
+          <h1 className="text-2xl font-semibold">
             <bdi>{board.name}</bdi>
           </h1>
           {board.visibility !== 'everyone' && (
