@@ -1,0 +1,313 @@
+ar:
+  widget:
+    errors:
+      disabled: 'الأداة المصغّرة غير مفعّلة.'
+      invalid_token: 'رمز الزائر غير صالح أو منتهي الصلاحية.'
+      linked_elsewhere: 'عنوان البريد الإلكتروني هذا يخص حسابًا آخر.'
+      no_account: 'لا يوجد حساب لهذا الزائر.'
+      staff_account: 'يسجّل المشرفون والمسؤولون الدخول في موقع الملاحظات، لا عبر الأداة المصغّرة.'
+      blocked: 'هذا الحساب محظور.'
+  webhook_templates:
+    new_post: 'ملاحظة جديدة في %{board}: %{post}'
+    new_post_pending_approval: 'ملاحظة بانتظار الموافقة في %{board}: %{post}'
+    delete_post: 'تم حذف المنشور #%{id}'
+    post_status_change: 'أصبحت حالة %{post}: %{status}'
+    new_comment: 'علّق %{author} على %{post}'
+    new_vote: 'صوّت %{author} لـ %{post}'
+    new_user: 'مستخدم جديد: %{user}'
+    open: 'فتح'
+  errors:
+    unknown: 'حدث خطأ غير معروف'
+    unauthorized: 'غير مصرّح لك'
+    email_domain_not_allowed: 'لا يمكنك التسجيل بعنوان البريد الإلكتروني المقدَّم'
+    not_logged_in: 'يجب تسجيل الدخول للوصول إلى هذه الصفحة'
+    not_enough_privileges: 'ليست لديك صلاحيات الوصول إلى هذه الصفحة'
+    user_blocked_or_deleted: 'لا يمكنك الوصول إلى حسابك لأنه محظور أو محذوف.'
+    user_pending_approval: 'حسابك بانتظار موافقة المسؤول. ستتلقى بريدًا إلكترونيًا عندما يمكنك تسجيل الدخول.'
+    o_auth_login_error: 'حدث خطأ أثناء تسجيل الدخول عبر %{name}. يُرجى التواصل مع مسؤول الموقع أو تجربة مزود آخر.'
+    board:
+      update_order: 'حدث خطأ أثناء إعادة ترتيب اللوحات'
+    post_status:
+      update_order: 'حدث خطأ أثناء إعادة ترتيب الحالات'
+  defaults:
+    user_full_name: 'مستخدم مجهول'
+    deleted_user_full_name: 'مستخدم محذوف'
+  mailers:
+    admin:
+      test_email:
+        subject: '[%{site_name}] بريد تجريبي'
+        body: 'وصل هذا البريد التجريبي من %{site_name}، فإرسال البريد يعمل.'
+        details: 'أُرسل عبر %{delivery_method} من %{from}.'
+      user_pending_approval:
+        subject: '[%{site_name}] حساب جديد بانتظار الموافقة: %{name}'
+        body_html: 'سجّل <strong>%{name}</strong> (%{email}) وينتظر موافقتك.'
+        review: 'المراجعة في الإشراف › المستخدمون'
+    devise:
+      welcome_greeting: 'مرحبًا بك في %{site_name}، %{email}!'
+      opening_greeting: 'مرحبًا %{email}!'
+      confirmation_instructions:
+        body: 'يمكنك تأكيد البريد الإلكتروني لحسابك عبر الرابط أدناه:'
+        action: 'تأكيد حسابي'
+      email_changed:
+        body: 'نتواصل معك لإعلامك بأن بريدك الإلكتروني يجري تغييره إلى %{email}.'
+        body2: 'نتواصل معك لإعلامك بأن بريدك الإلكتروني قد تغيّر إلى %{email}.'
+      password_change:
+        body: 'نتواصل معك لإعلامك بأن كلمة مرورك قد تغيّرت.'
+      reset_password:
+        body: 'طلب شخص ما رابطًا لتغيير كلمة مرورك. يمكنك فعل ذلك عبر الرابط أدناه.'
+        body2: 'إذا لم تطلب ذلك، فتجاهل هذا البريد.'
+        body3: 'لن تتغيّر كلمة مرورك حتى تفتح الرابط أعلاه وتنشئ كلمة مرور جديدة.'
+        action: 'تغيير كلمة المرور'
+    user:
+      opening_greeting: 'مرحبًا %{name}!'
+      closing_greeting: 'نتمنى لك يومًا سعيدًا!'
+      learn_more: 'انقر هنا لمعرفة المزيد'
+      unsubscribe_from_post_html: 'منزعج؟ يمكنك إيقاف الإشعارات لهذا المنشور %{href}'
+      unsubscribe_from_site_html: 'منزعج؟ يمكنك إيقاف كل الإشعارات %{href}'
+      unsubscribe_link: 'من هنا'
+      notify_post_owner:
+        subject: '[%{site_name}] تعليق جديد على "%{post}"'
+        body_html: 'هناك تعليق جديد من <b>%{user}</b> على منشورك <b>%{post}</b>'
+      notify_comment_owner:
+        subject: '[%{site_name}] رد جديد على تعليقك في المنشور "%{post}"'
+        body_html: 'هناك رد جديد من <b>%{user}</b> على تعليقك في المنشور <b>%{post}</b>'
+      notify_follower_of_post_update:
+        subject: '[%{site_name}] تحديث جديد للمنشور "%{post}"'
+        body_html: 'هناك تحديث جديد على المنشور الذي تتابعه <b>%{post}</b>'
+      notify_follower_of_post_status_change:
+        subject: '[%{site_name}] تغيّرت حالة المنشور "%{post}"'
+        body_html: 'تغيّرت حالة المنشور الذي تتابعه <b>%{post}</b>'
+      notify_follower_of_changelog_entry:
+        subject: '[%{site_name}] جديد في سجل التغييرات: %{title}'
+        body_html: 'في سجل التغييرات إدخال جديد، <strong>%{title}</strong>. وهو ينفّذ ملاحظات تتابعها'
+        read_entry: 'قراءة سجل التغييرات'
+      account_approved:
+        subject: '[%{site_name}] تمت الموافقة على حسابك'
+        body_html: 'وافق أحد المسؤولين على حسابك. يمكنك تسجيل الدخول الآن.'
+        sign_in: 'تسجيل الدخول'
+      recap:
+        subject: '[%{site_name}] ملخص نشاط مساحة الملاحظات (%{frequency})'
+        body_html: 'إليك ملخص الأنشطة في مساحة الملاحظات (%{frequency})'
+        published_posts_count_html: 'ملاحظات جديدة منشورة: %{count}'
+        pending_posts_count_html: 'ملاحظات جديدة بانتظار الموافقة: %{count}'
+        status_changes_title: 'تغييرات حالة المنشورات التي تتابعها'
+        no_status: 'بلا حالة'
+        top_posts_title: 'الأكثر تصويتًا في هذه الفترة'
+        period_votes:
+          one: 'صوت جديد واحد'
+          other: 'أصوات جديدة: %{count}'
+        more_posts: 'و%{count} أخرى'
+  activerecord:
+    models:
+      board:
+        one: 'لوحة'
+        other: 'اللوحات'
+      comment:
+        one: 'تعليق'
+        other: 'التعليقات'
+      like:
+        one: 'صوت'
+        other: 'الأصوات'
+      o_auth:
+        one: 'OAuth'
+        other: 'OAuth'
+      post_status:
+        one: 'حالة'
+        other: 'الحالات'
+      post:
+        one: 'منشور'
+        other: 'المنشورات'
+      user:
+        one: 'مستخدم'
+        other: 'المستخدمون'
+      webhook:
+        one: 'Webhook'
+        other: 'Webhooks'
+    attributes:
+      ldap_config:
+        enabled: 'استخدام تسجيل الدخول عبر LDAP'
+        label: 'اسم الحساب في صفحة تسجيل الدخول'
+        host: 'الخادم'
+        port: 'المنفذ'
+        encryption: 'التشفير'
+        verify_certificate: 'التحقق من شهادة الخادم'
+        base_dn: 'Base DN'
+        bind_dn: 'حساب الخدمة (bind DN)'
+        bind_password: 'كلمة مرور حساب الخدمة'
+        user_filter: 'عامل تصفية المستخدمين'
+        email_attribute: 'السمة التي تحوي البريد الإلكتروني'
+        name_attribute: 'السمة التي تحوي الاسم'
+        auto_create_users: 'إنشاء حساب عند أول تسجيل دخول'
+      saml_config:
+        enabled: 'استخدام تسجيل الدخول الموحّد SAML'
+        label: 'نص الزر'
+        idp_entity_id: 'معرّف كيان مزود الهوية (المُصدِر)'
+        idp_sso_url: 'رابط تسجيل الدخول الموحّد لمزود الهوية'
+        idp_cert: 'شهادة التوقيع لمزود الهوية'
+        email_attribute: 'السمة التي تحوي البريد الإلكتروني'
+        name_attribute: 'السمة التي تحوي الاسم'
+        auto_create_users: 'إنشاء حساب عند أول تسجيل دخول'
+      board:
+        visibility: 'الظهور'
+        name: 'الاسم'
+        description: 'الوصف'
+        order: 'الترتيب'
+      comment:
+        body: 'النص'
+        is_post_update: 'تحديث المنشور'
+        user_id: 'الكاتب'
+        post_id: 'المنشور'
+        parent_id: 'التعليق الأصلي'
+      follow:
+        user_id: 'المستخدم'
+        post_id: 'المنشور'
+      like:
+        user_id: 'المستخدم'
+        post_id: 'المنشور'
+      o_auth:
+        name: 'الاسم'
+        logo: 'الشعار'
+        is_enabled: 'مفعّل'
+        client_id: 'Client ID'
+        client_secret: 'Client secret'
+        authorize_url: 'رابط التفويض'
+        token_url: 'رابط الرمز'
+        profile_url: 'رابط الملف الشخصي'
+        scope: 'النطاق (Scope)'
+        json_user_name_path: 'مسار JSON لاسم المستخدم'
+        json_user_email_path: 'مسار JSON لبريد المستخدم'
+      post_status:
+        name: 'الاسم'
+        color: 'اللون'
+        order: 'الترتيب'
+        show_in_roadmap: 'العرض في خارطة الطريق'
+      post:
+        title: 'العنوان'
+        description: 'الوصف'
+        approval_status: 'حالة الموافقة'
+        approval_status_approved: 'تمت الموافقة'
+        approval_status_pending: 'بانتظار الموافقة'
+        approval_status_rejected: 'مرفوض'
+        board_id: 'لوحة المنشور'
+        user_id: 'كاتب المنشور'
+        post_status_id: 'حالة المنشور'
+      tenant:
+        site_name: 'اسم الموقع'
+        site_logo: 'شعار الموقع'
+        site_favicon: 'رابط الأيقونة المفضلة'
+        subdomain: 'النطاق الفرعي'
+        locale: 'اللغة'
+        custom_domain: 'نطاق مخصص'
+      tenant_setting:
+        brand_display: 'العرض'
+        use_browser_locale: 'استخدام لغة المتصفح'
+        is_private: 'موقع خاص'
+        use_gravatar: 'عرض الصور الرمزية من Gravatar'
+        require_two_factor_for_staff: 'اشتراط المصادقة الثنائية للمسؤولين والمشرفين'
+        email_registration_policy: 'سياسة التسجيل بالبريد الإلكتروني'
+        allowed_email_domains: 'نطاقات البريد الإلكتروني المسموح بها'
+        allow_anonymous_feedback: 'السماح بالملاحظات المجهولة'
+        feedback_approval_policy: 'سياسة الموافقة على الملاحظات'
+        require_user_approval: 'الموافقة على الحسابات الجديدة'
+        trusted_after_posts: 'موثوق بعد عدد من المنشورات الموافق عليها'
+        show_vote_count: 'عرض عدد الأصوات للمستخدمين'
+        show_vote_button_in_board: 'عرض أزرار التصويت في صفحة اللوحة'
+        hide_unused_statuses_in_filter_by_status: 'إخفاء الحالات غير المستخدمة في التصفية حسب الحالة'
+        show_powered_by: 'عرض "Powered by Astuto"'
+        root_board_id: 'الصفحة الرئيسية'
+        logo_links_to: 'يشير الشعار إلى'
+        logo_custom_url: 'رابط مخصص للشعار'
+        show_roadmap_in_header: 'عرض رابط خارطة الطريق في الترويسة'
+        collapse_boards_in_header: 'طيّ اللوحات في الترويسة'
+        roadmap_enabled: 'تفعيل خارطة الطريق'
+        default_post_sorting: 'الترتيب الافتراضي للمنشورات'
+        custom_links: 'روابط مخصصة في الترويسة'
+        login_only_with_oauth: 'عرض تسجيل الدخول عبر OAuth فقط'
+        mail_logo_size: 'حجم الشعار في رسائل البريد'
+        custom_css: 'CSS مخصص'
+      user:
+        email: 'البريد الإلكتروني'
+        full_name: 'الاسم الكامل'
+        password: 'كلمة المرور'
+        password_confirmation: 'تأكيد كلمة المرور'
+        role: 'الدور'
+        notifications_enabled: 'الإشعارات مفعّلة'
+        recap_notification_frequency: 'تواتر رسائل الملخص'
+      webhook:
+        name: 'الاسم'
+        description: 'الوصف'
+        is_enabled: 'مفعّل'
+        trigger: 'المشغّل'
+        url: 'الرابط'
+        http_body: 'نص طلب HTTP'
+        http_method: 'طريقة HTTP'
+        http_headers: 'ترويسات طلب HTTP'
+    errors:
+      messages:
+        invalid: 'غير صالح'
+        required: 'إلزامي'
+        blank: 'لا يمكن أن يكون فارغًا'
+        taken: 'مستخدم بالفعل'
+        too_short: 'قصير جدًا (الحد الأدنى %{count} أحرف)'
+        too_long: 'طويل جدًا (الحد الأقصى %{count} حرفًا)'
+  instance_admin:
+    title: 'إدارة النسخة'
+    tenants:
+      title: 'مساحات الملاحظات'
+      new: 'مساحة ملاحظات جديدة'
+      create: 'إنشاء مساحة ملاحظات'
+      site_name: 'الاسم'
+      subdomain: 'النطاق الفرعي'
+      subdomain_hint: 'حروف وأرقام وشَرطات. يصبح العنوان <subdomain>.%{host}.'
+      owner_email: 'بريد المالك'
+      owner_name: 'اسم المالك'
+      locale: 'اللغة'
+      address: 'العنوان'
+      status: 'الحالة'
+      users: 'المستخدمون'
+      posts: 'المنشورات'
+      created: 'تاريخ الإنشاء'
+      actions: 'الإجراءات'
+      edit: 'تعديل'
+      save: 'حفظ'
+      back: 'العودة إلى القائمة'
+      block: 'حظر'
+      unblock: 'إلغاء الحظر'
+      empty: 'لا توجد مساحات ملاحظات بعد.'
+      statuses:
+        active: 'نشطة'
+        pending: 'معلّقة'
+        blocked: 'محظورة'
+      custom_domain: 'نطاق مخصص'
+      custom_domain_hint: 'اختياري. أضف أولًا سجل CNAME يشير بالنطاق إلى %{target}. اتركه فارغًا لإزالته.'
+      created_title: '%{site_name} جاهزة'
+      owner_credentials: 'بيانات دخول المالك. لن تُعرض كلمة المرور إلا الآن:'
+      password_hint: 'أرسلها إلى المالك عبر قناة آمنة واطلب منه تغييرها بعد أول تسجيل دخول.'
+      updated: 'تم حفظ %{subdomain}.'
+      blocked: 'تم حظر %{subdomain}. تعرض صفحاتها إشعارًا؛ وتبقى البيانات.'
+      unblocked: 'أصبحت %{subdomain} نشطة مجددًا.'
+      deleted: 'تم حذف %{subdomain} وكل بياناتها.'
+      delete_title: 'حذف مساحة الملاحظات'
+      delete_warning: 'يحذف اللوحات والمنشورات والتعليقات والأصوات والمستخدمين وWebhooks وإعدادات مساحة الملاحظات هذه. لا يمكن التراجع عن ذلك. للاحتفاظ بالبيانات، احظرها بدلًا من ذلك.'
+      confirm_label: 'اكتب "%{subdomain}" للتأكيد'
+      confirm_mismatch: 'النطاق الفرعي غير مطابق. لم يُحذف شيء.'
+      delete: 'حذف نهائي'
+  pending_tenant:
+    title: 'تحقّق من عنوان بريدك الإلكتروني'
+    body: 'يُرجى التحقق من صندوق الوارد (ومجلد البريد العشوائي) والنقر على رابط التفعيل.'
+    help: 'تحتاج إلى مساعدة؟ تواصل مع مسؤول هذه النسخة.'
+  two_factor:
+    invalid_code: 'الرمز غير صالح. استخدم الرمز الحالي من تطبيق المصادقة أو رمزًا احتياطيًا لم يُستخدم.'
+    login_expired: 'استغرق تسجيل الدخول وقتًا طويلًا. يُرجى إدخال بريدك الإلكتروني وكلمة المرور مرة أخرى.'
+    setup_required: 'تشترط مساحة الملاحظات هذه المصادقة الثنائية للمسؤولين والمشرفين. أعِدّها أولًا في إعدادات ملفك الشخصي.'
+    already_enabled: 'المصادقة الثنائية مفعّلة بالفعل.'
+    not_enabled: 'المصادقة الثنائية متوقفة.'
+  saml:
+    metadata_invalid: 'هذه ليست بيانات وصفية لمزود هوية SAML (ملف XML يحوي SingleSignOnService).'
+  ldap:
+    invalid_login: 'اسم الدخول أو كلمة المرور غير صحيحين لـ %{label}.'
+    not_found: 'لم يُعثر على إدخال فريد لاسم الدخول هذا. تحقق من Base DN ومن عامل تصفية المستخدمين.'
+  post:
+    merge:
+      same_post: 'لا يمكن دمج منشور في نفسه.'
+      already_merged: 'أحد المنشورين مدمج بالفعل.'

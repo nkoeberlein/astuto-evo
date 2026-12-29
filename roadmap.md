@@ -81,7 +81,7 @@ Astuto Evolution continues the archived [astuto/astuto](https://github.com/astut
 - Devise stays for login, OAuth and emails; the login pages become SPA pages against JSON endpoints.
 - The old frontend gets replaced page by page and removed completely at the end (`react-rails`, `react_ujs`, Redux, Bootstrap, jQuery, Turbolinks, Webpack, `i18n-js` 3, the `connection_pool` pin).
 
-**Requirements for the new UI:** mobile first, dark mode, WCAG 2.2 AA, branding via CSS variables, one component set that also serves the embeddable widget, translations from the existing YAML files (exported as JSON), RTL-ready (CSS logical properties, `dir` from the locale; RTL translations as soon as someone contributes them).
+**Requirements for the new UI:** mobile first, dark mode, WCAG 2.2 AA, branding via CSS variables, one component set that also serves the embeddable widget, translations from the existing YAML files (exported as JSON), RTL-ready (CSS logical properties, `dir` from the locale; Arabic and Hebrew as the first RTL translations).
 
 **Multi-tenancy stays (decided).** Several feedback portals per instance matter to companies with several products or brands and to agencies (#76), and they are the basis of a possible hosted variant. **No billing (decided):** the Stripe billing and trial of the discontinued astuto.io offering are removed. Custom domains stay (TLS via Caddy on-demand TLS, see `docs/multi-tenancy.md`); the disabled tenant sign-up falls away with the old frontend, tenants are created in the instance admin at `/instance` or via a rake task (#76).
 
@@ -146,7 +146,7 @@ The most frequent problems from the upstream issues: HTTPS behind a reverse prox
 | Version | Content | Criterion |
 |---|---|---|
 | `2.0.0-alpha` | Phase 1 + 2 | Rails 8.1, Ruby 4.0, PG 19, tests green, image on GHCR, migration from 1.x documented → ✅ alpha.3 (26.10.2026) |
-| `2.0.0-beta` | + Phase 3 (public pages), MCP server | New frontend for all visitor pages, MCP with basic tools → ✅ **beta.1 (30.10.2026)**; open until GA: RTL translations (migration test 1.x → 2.0 passed on 29.12.2026; #30 decided: covered by existing settings, docs/access-control.md) |
+| `2.0.0-beta` | + Phase 3 (public pages), MCP server | New frontend for all visitor pages, MCP with basic tools → ✅ **beta.1 (30.10.2026)**; RTL translations (Arabic, Hebrew), migration test 1.x → 2.0 and the #30 decision (covered by existing settings, docs/access-control.md) done on 29.12.2026 |
 | `2.0.0` | + Phase 3 complete | React 16/Redux/Bootstrap 4 fully removed, docs adopted |
 | `2.1` | Phase 4 | Duplicate detection, AI features, changelog → largely delivered in beta.1; still open: semantic duplicates (pgvector) |
 | `2.2+` | Phase 5 | Widget, import, private boards, LDAP → largely delivered in beta.1; still open: attachments (#253), imports (#368) |
