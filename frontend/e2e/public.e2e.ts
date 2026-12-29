@@ -39,6 +39,10 @@ test.describe('public pages', () => {
     await page.goto('/login')
     await page.getByRole('link', { name: "Didn't receive confirmation instructions?" }).click()
     await expect(page).toHaveURL(/\/confirmation\/new$/)
+    // The URL changes before the page is loaded: wait for it, or the login form gets the email
+    await expect(
+      page.getByRole('heading', { name: 'Resend confirmation instructions' }),
+    ).toBeVisible()
     await page.getByLabel('Email').fill('nobody@example.com')
     await page.getByRole('button', { name: 'Resend confirmation instructions' }).click()
     await expect(page.getByRole('status')).toContainText('If your email address exists')
