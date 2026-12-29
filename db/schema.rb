@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_10_30_040000) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_29_120000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -69,6 +69,8 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_30_040000) do
     t.datetime "followers_notified_at"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "external_id", limit: 200
+    t.index ["tenant_id", "external_id"], name: "index_changelog_entries_on_tenant_id_and_external_id", unique: true, where: "(external_id IS NOT NULL)"
     t.index ["tenant_id", "published_at"], name: "index_changelog_entries_on_tenant_id_and_published_at"
     t.index ["tenant_id"], name: "index_changelog_entries_on_tenant_id"
     t.index ["user_id"], name: "index_changelog_entries_on_user_id"

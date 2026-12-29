@@ -38,6 +38,25 @@ module Swagger
       }
     end
 
+    # Changelog entry schema
+    def self.ChangelogEntry
+      {
+        type: :object,
+        properties: {
+          id: { type: :integer, description: 'Unique ID for the changelog entry' },
+          title: { type: :string, description: 'Title of the entry' },
+          body: { type: :string, description: 'Text of the entry in Markdown' },
+          external_id: { type: [:string, :null], description: 'ID of the source, e.g. the release tag (unique per feedback space)' },
+          published: { type: :boolean, description: 'Whether the entry is published (visible to everyone)' },
+          published_at: { type: [:string, :null], description: 'Date and time of the publication (null for drafts)' },
+          post_ids: { type: :array, items: { type: :integer }, description: 'IDs of the linked Posts' },
+          created_at: { type: :string, description: 'Date and time when the entry was created' },
+          updated_at: { type: :string, description: 'Date and time when the entry was last updated' }
+        },
+        required: %w[id title body external_id published published_at post_ids created_at updated_at]
+      }
+    end
+
     # Comment schema
     def self.Comment
       {

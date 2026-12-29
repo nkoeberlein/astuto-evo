@@ -173,6 +173,7 @@ Rails.application.routes.draw do
       namespace :v1 do
         resources :boards, only: [:index, :show, :create]
         resources :post_statuses, only: [:index]
+        resources :changelog_entries, only: [:index, :show, :create, :update, :destroy]
         resources :posts, only: [:index, :show, :create, :update, :destroy] do
           member do
             put :update_board

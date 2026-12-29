@@ -5,10 +5,10 @@ Astuto Evolution: community continuation of Astuto, a self-hosted customer feedb
 
 ## Structure
 - `app/controllers` – Rails controllers; `app/controllers/api/v1` – public REST API (API keys); `app/controllers/api/app/v1` – JSON API for the v2 frontend (session + CSRF); `app/controllers/instance_admin` – operator pages at `/instance` (multi-tenancy, HTTP Basic with `INSTANCE_ADMIN_PASSWORD`, plain ERB without JS)
-- `app/serializers/api/app/v1` – camelCase JSON for the app API (never expose author emails); `app/queries` – query objects (e.g. `BoardPostsQuery`)
+- `app/serializers/api/app/v1` – camelCase JSON for the app API (never expose author emails); `app/serializers/api/v1` – snake_case JSON shared by the REST API and the MCP tools (changelog entries; older REST resources use the constants in `Api::V1::Serializers`); `app/queries` – query objects (e.g. `BoardPostsQuery`)
 - `frontend/` – v2 frontend (React 19, TS 7, TanStack Router/Query, Tailwind 4, shadcn/ui, Biome), serves every page at `/` (`SpaController`; built files under `/next/assets`, old `/next/*` URLs redirect); see `frontend/README.md`
 - `app/policies` – Pundit authorization (one policy per model)
-- `app/workflows` – service objects for multi-step logic (OAuth exchange, sign-in, tenant creation); `CreatePostWorkflow` is the only way to create posts with follow and initial status (app API, REST API, MCP)
+- `app/workflows` – service objects for multi-step logic (OAuth exchange, sign-in, tenant creation); `CreatePostWorkflow` is the only way to create posts with follow and initial status (app API, REST API, MCP); `ImportChangelogEntryWorkflow` saves changelog entries for the REST API and MCP (upsert by `external_id`, audit)
 - `app/services/mcp` – MCP server on the official `mcp` gem: `server.rb` builds it, one class per tool in `tools/` (inherit `Mcp::Tools::Base`, implement `self.run(user:, **args)`), shared queries in `post_data.rb`; endpoint `McpController` (`/mcp`, API key of a moderator)
 - `app/services/ai/client.rb` – opt-in AI provider (OpenAI-compatible, Ollama, Anthropic; needs `AI_PROVIDER` and `AI_MODEL`); used by `Api::App::V1::SummariesController`
 - `app/lib` – small helpers (`SafeUrl` for admin-entered link URLs, `SafeUrl.local_path?` for return targets after sign-in, `ApiToken` reads API keys for MCP and Rack::Attack, `PostSpamCheck` honeypot/fill-time checks, Liquid filters)

@@ -24,6 +24,7 @@ The MCP endpoint is built on the official [MCP Ruby SDK](https://github.com/mode
 | `update_post_status` | No | Updates a post's workflow status (`post_status_id`), board (`board_id`), or moderation status (`approval_status`) and notifies followers. |
 | `merge_posts` | No | Merges a duplicate into another post: votes, followers and comments move to the target, the duplicate redirects there. Not reversible. |
 | `add_comment` | No | Adds a comment, threaded reply (`parent_id`), or official post update (`is_post_update: true`) and triggers follower notifications. |
+| `save_changelog_entry` | No | Writes a changelog entry, a draft unless `published` is true. `external_id` (e.g. the release tag) updates the entry of that release instead of adding a second one; `post_ids` links the delivered posts, whose followers get an email on publication. |
 
 ### Configuration Examples
 
@@ -90,6 +91,15 @@ The assistant then calls `search_posts`, and either `add_comment` or `create_pos
 - The source link is visible to moderators only (post page, REST API, MCP), because it usually
   points to internal tools. Moderators can change it when editing the post.
 - Posts created for someone else appear in the audit log (`post.create_for_author`).
+
+### Recipe: release notes from commits
+
+Ask the assistant, in a repository with the MCP server connected: *"Read the commits and merged
+pull requests since tag v2.0.0, write release notes for our users (what changed for them, no
+commit hashes), find the feedback posts they deliver with `search_posts`, and save it with
+`save_changelog_entry` as a draft with `external_id` v2.1.0."* A moderator reads the draft on the
+changelog page and publishes it. For pipelines without an assistant see
+[api.md › Changelog from a release pipeline](api.md#changelog-from-a-release-pipeline).
 
 ## 2. Optional AI Provider (`Ai::Client`)
 

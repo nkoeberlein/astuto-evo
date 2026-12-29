@@ -6,7 +6,8 @@ module Mcp
   module Server
     NAME = 'astuto-evolution-mcp'
     INSTRUCTIONS = 'Astuto Evolution MCP server. Use these tools to search and triage customer feedback, ' \
-                   'inspect top requests and roadmaps, update post statuses, and post moderator replies.'
+                   'inspect top requests and roadmaps, update post statuses, post moderator replies, and write ' \
+                   'changelog entries (drafts by default).'
 
     TOOLS = [
       Tools::ListBoards,
@@ -17,7 +18,8 @@ module Mcp
       Tools::CreatePost,
       Tools::UpdatePostStatus,
       Tools::AddComment,
-      Tools::MergePosts
+      Tools::MergePosts,
+      Tools::SaveChangelogEntry
     ].freeze
 
     def self.build(user:)
