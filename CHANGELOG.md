@@ -10,6 +10,10 @@ Issue numbers refer to the archived [astuto/astuto](https://github.com/astuto/as
 - All locales are complete: the missing keys (~500 per language, mostly the new site settings, moderation, widget and changelog texts) are translated for `cs`, `de`, `el`, `es`, `fr`, `hi`, `it`, `nl`, `pl`, `pt`, `ru`, `sr`, `sv`, `tr`, `vi` and `zh-CN`, and **Japanese and Korean are enabled**. Fixing placeholder mismatches in older Devise translations on the way. Machine-translated as a base — native review through the translation platform is still welcome.
 - The Rails framework strings (dates, numbers, plural forms) come from the `rails-i18n` gem instead of falling back to English.
 
+### Security
+- Rails 8.1.4.1 (security release: Strong Parameters bypass, `RemoteIp` spoofing, XSS in Action View helpers, Active Storage file access), Puma 8.0.6, Rack 3.2.9, Nokogiri 1.20.0, Loofah 2.25.3, rails-html-sanitizer 1.7.2, websocket-driver 0.9.2 and smaller fixes (addressable, bootsnap, crass, msgpack, rdoc, Trix).
+- Frontend build: Vite 8.4.6 (the dev server could be made to run code from the network; the production image never runs it), parse5 and semver.
+
 ### Fixes
 - Some older Devise translations (es, fr, ko, ru, zh-CN) lacked the `%{authentication_keys}`/`%{resource}` placeholders.
 
