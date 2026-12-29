@@ -11,16 +11,49 @@ export function textDirection(locale: string): 'rtl' | 'ltr' {
 }
 export type TFunction = (key: string, vars?: Vars) => string
 
+const pluralRules = new Map<string, Intl.PluralRules>()
+
+function pluralCategory(locale: string, count: number): Intl.LDMLPluralRule {
+  let rules = pluralRules.get(locale)
+  if (!rules) {
+    try {
+      rules = new Intl.PluralRules(locale)
+    } catch {
+      rules = new Intl.PluralRules('en')
+    }
+    pluralRules.set(locale, rules)
+  }
+  return rules.select(count)
+}
+
+// Picks the plural form for `count`: `one` only for exactly 1 (older `one` texts may
+// say "1" literally, while CLDR's `one` also covers 21 in Russian or Serbian), then the
+// locale's `few`/`many`/`two`/`zero` form if the translation has one, else `other`.
+function pluralForm(
+  node: Translations,
+  count: number,
+  locale: string,
+): Translations[string] | undefined {
+  if (count === 1) return node.one ?? node.other
+  const category = pluralCategory(locale, count)
+  return (category !== 'one' ? node[category] : undefined) ?? node.other
+}
+
 // Looks up a dotted key in Rails-style translations: %{name} interpolation,
-// one/other pluralization via `count`. Missing keys return the key itself.
-export function translate(translations: Translations, key: string, vars?: Vars): string {
+// pluralization via `count`. Missing keys return the key itself.
+export function translate(
+  translations: Translations,
+  key: string,
+  vars?: Vars,
+  locale = 'en',
+): string {
   let node: string | Translations | undefined = translations
   for (const part of key.split('.')) {
     node = typeof node === 'object' ? node[part] : undefined
   }
 
   if (typeof node === 'object' && vars?.count !== undefined) {
-    node = Number(vars.count) === 1 ? (node.one ?? node.other) : node.other
+    node = pluralForm(node, Number(vars.count), locale)
   }
   if (typeof node !== 'string') return key
 
@@ -40,7 +73,7 @@ export function I18nProvider(props: {
 }) {
   const { locale, translations, children } = props
   const value = useMemo<I18n>(
-    () => ({ locale, t: (key, vars) => translate(translations, key, vars) }),
+    () => ({ locale, t: (key, vars) => translate(translations, key, vars, locale) }),
     [locale, translations],
   )
   return <I18nContext value={value}>{children}</I18nContext>
