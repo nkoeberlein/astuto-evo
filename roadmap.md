@@ -146,7 +146,7 @@ The most frequent problems from the upstream issues: HTTPS behind a reverse prox
 | Version | Content | Criterion |
 |---|---|---|
 | `2.0.0-alpha` | Phase 1 + 2 | Rails 8.1, Ruby 4.0, PG 19, tests green, image on GHCR, migration from 1.x documented → ✅ alpha.3 (26.10.2026) |
-| `2.0.0-beta` | + Phase 3 (public pages), MCP server | New frontend for all visitor pages, MCP with basic tools → ✅ **beta.1 (30.10.2026)**; open until GA: RTL translations, a migration test against real data (#30 decided: covered by existing settings, docs/access-control.md) |
+| `2.0.0-beta` | + Phase 3 (public pages), MCP server | New frontend for all visitor pages, MCP with basic tools → ✅ **beta.1 (30.10.2026)**; open until GA: RTL translations (migration test 1.x → 2.0 passed on 29.12.2026; #30 decided: covered by existing settings, docs/access-control.md) |
 | `2.0.0` | + Phase 3 complete | React 16/Redux/Bootstrap 4 fully removed, docs adopted |
 | `2.1` | Phase 4 | Duplicate detection, AI features, changelog → largely delivered in beta.1; still open: semantic duplicates (pgvector) |
 | `2.2+` | Phase 5 | Widget, import, private boards, LDAP → largely delivered in beta.1; still open: attachments (#253), imports (#368) |
