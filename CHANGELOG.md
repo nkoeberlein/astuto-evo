@@ -5,8 +5,9 @@ Issue numbers refer to the archived [astuto/astuto](https://github.com/astuto/as
 
 ## [Unreleased]
 
-### Added
-- **Changelog from release pipelines**: the REST API has `/api/v1/changelog_entries` (list, also by `external_id`; show, create, update, delete). A POST with an `external_id` such as the release tag updates the entry that already has it, so a pipeline can run twice; new entries are drafts unless `published` is true. docs/api.md has ready-made steps for GitHub Actions and GitLab CI. The MCP tool `save_changelog_entry` lets an AI assistant write release notes from commits and save them as a draft. New column `changelog_entries.external_id` (migration runs on start).
+## [2.0.0] – 2026-12-30
+
+The first stable release of Astuto Evolution. Coming from Astuto 1.x, read UPGRADING.md first; the full list of changes since 1.x is in the sections of the 2.0.0 pre-releases below. Changes since 2.0.0-beta.1:
 
 ### Changed
 - **PostgreSQL 19** is the tested version (`postgres:19-trixie` in `docker-compose.yml`, also in CI); 18 keeps working. Upgrading needs a dump and restore into a new volume, see UPGRADING.md. Development setups start with a fresh, seeded database in the new volume `pgdata19`; the old `pgdata` volume is left as it was.
@@ -21,9 +22,12 @@ Issue numbers refer to the archived [astuto/astuto](https://github.com/astuto/as
 - Rails 8.1.4.1 (security release: Strong Parameters bypass, `RemoteIp` spoofing, XSS in Action View helpers, Active Storage file access), Puma 8.0.6, Rack 3.2.9, Nokogiri 1.20.0, Loofah 2.25.3, rails-html-sanitizer 1.7.2, websocket-driver 0.9.2 and smaller fixes (addressable, bootsnap, crass, msgpack, rdoc, Trix).
 - Frontend build: Vite 8.4.6 (the dev server could be made to run code from the network; the production image never runs it), parse5 and semver.
 
+### Features
+- **Changelog from release pipelines**: the REST API has `/api/v1/changelog_entries` (list, also by `external_id`; show, create, update, delete). A POST with an `external_id` such as the release tag updates the entry that already has it, so a pipeline can run twice; new entries are drafts unless `published` is true. docs/api.md has ready-made steps for GitHub Actions and GitLab CI. The MCP tool `save_changelog_entry` lets an AI assistant write release notes from commits and save them as a draft. New column `changelog_entries.external_id` (migration runs on start).
+
 ### Fixes
 - Some older Devise translations (es, fr, ko, ru, zh-CN) lacked the `%{authentication_keys}`/`%{resource}` placeholders.
-- Japanese and Korean were missing from the language list in Site settings › General (they showed as `ja` and `ko`); the plural error message of Devise was still English in both.
+- Japanese and Korean were missing from the language list in the site settings (they showed as `ja` and `ko`); the plural error message of Devise was still English in both.
 - Posts, comments, board names and changelog entries written in another script than the interface keep their own direction (an English title on an Arabic page no longer shows its "!" at the wrong end).
 - The post page showed an empty card in the sidebar to visitors who are not logged in.
 - Counts in Czech, Polish, Russian, Serbian and other languages with more than two plural forms use the right form ("3 pozvánky", not "3 pozvánek"): the frontend picks `few` and `many` forms.

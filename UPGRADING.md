@@ -39,6 +39,20 @@ settings depend on it.
   update and adjust selectors in Site settings › Appearance; the preview there shows the
   result before saving.
 
+## From 2.0.0 pre-releases (alpha, beta) to 2.0.0
+
+The database is migrated automatically when the container starts (new column
+`changelog_entries.external_id`). Nothing else is required; worth a look:
+
+- **PostgreSQL 19** is the tested version now; 18 keeps working. Moving to 19 needs a dump and
+  restore, see the next section.
+- **Site settings › General** is split into smaller pages (General, Header and navigation,
+  Emails, Board display, Access and privacy, Moderation). `/site_settings/general` still
+  exists; bookmarks to it open the first of them.
+- **Custom CSS:** the interface font is now IBM Plex Sans, statuses are a dot with their name
+  instead of a filled badge, and text links use the text color. Check custom CSS that styled
+  these; `--font-sans` sets another font (docs/appearance.md).
+
 ## PostgreSQL 14 or 18 → 19
 
 PostgreSQL 14 reached end of life on 2026-11-12; PostgreSQL 19 is out and is what
