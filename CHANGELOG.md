@@ -6,6 +6,7 @@ Issue numbers refer to the archived [astuto/astuto](https://github.com/astuto/as
 ## [Unreleased]
 
 ### Changed
+- **PostgreSQL 19** is the tested version (`postgres:19-trixie` in `docker-compose.yml`, also in CI); 18 keeps working. Upgrading needs a dump and restore into a new volume, see UPGRADING.md. Development setups start with a fresh, seeded database in the new volume `pgdata19`; the old `pgdata` volume is left as it was.
 - All locales are complete: the missing keys (~500 per language, mostly the new site settings, moderation, widget and changelog texts) are translated for `cs`, `de`, `el`, `es`, `fr`, `hi`, `it`, `nl`, `pl`, `pt`, `ru`, `sr`, `sv`, `tr`, `vi` and `zh-CN`, and **Japanese and Korean are enabled**. Fixing placeholder mismatches in older Devise translations on the way. Machine-translated as a base — native review through the translation platform is still welcome.
 - The Rails framework strings (dates, numbers, plural forms) come from the `rails-i18n` gem instead of falling back to English.
 

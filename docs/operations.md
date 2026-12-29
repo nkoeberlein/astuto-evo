@@ -9,7 +9,7 @@ instances, backups and Kubernetes. For the reverse proxy, HTTPS and SMTP see
 | Part | Notes |
 |---|---|
 | Web container (`ghcr.io/nkoeberlein/astuto-evo`) | Rails app, serves pages, API, MCP; port 3000 |
-| PostgreSQL 18 | the only place with data; Astuto stores no files |
+| PostgreSQL 19 (18 works too) | the only place with data; Astuto stores no files |
 | Worker container (optional) | same image, runs Sidekiq; needs Redis 7 or newer |
 | `SECRET_KEY_BASE` | keep it unchanged and back it up: sessions, API keys and the encrypted webhook settings depend on it |
 

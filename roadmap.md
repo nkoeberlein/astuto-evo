@@ -53,7 +53,7 @@ Astuto Evolution continues the archived [astuto/astuto](https://github.com/astut
 | Ruby | 3.0.6 (EOL) | **4.0.9** | 4.0 ✓ |
 | Rails | 6.1 (EOL) | **8.1.4** | 8.1 ✓ |
 | Devise | 4.7.3 | **5.0.4** | 5.x ✓ |
-| PostgreSQL | 14.5 (EOL 12.11.2026) | 18 (dev; the 19rc1 volume was discarded) | 19 (GA 19.11.2026) |
+| PostgreSQL | 14.5 (EOL 12.11.2026) | **19.0** (dev and CI) | 19 ✓ |
 | Node (build) | 20 (EOL) | **26** (runtime image without Node) | 26 LTS ✓ |
 | Debian base | 11 (EOL, image no longer built) | 13 trixie | 13 trixie |
 | Docker image | `riggraz/astuto`, amd64 | CI: `ghcr.io/nkoeberlein/astuto-evo`, amd64 + arm64 | ✓ |
@@ -96,7 +96,7 @@ Astuto Evolution continues the archived [astuto/astuto](https://github.com/astut
 ### Phase 1 – Platform (backend done) · P0
 - [x] Ruby 4.0.9, Rails 8.1.4 with `load_defaults` 8.1, Devise 5, Puma 8, Sidekiq 8.1, Debian trixie, Node 26 – tests green, no deprecations, production image runs
 - [x] Dependabot, `bundler-audit`, Brakeman, local `bin/ci`
-- [ ] PostgreSQL 19 at GA (the guide in [UPGRADING.md](UPGRADING.md) is ready and tested)
+- [x] PostgreSQL 19 (dev and CI on `postgres:19-trixie`; dump/restore 18 → 19 tested with the guide in [UPGRADING.md](UPGRADING.md))
 - [x] Security policy (`SECURITY.md`)
 - [x] Multi-tenancy mode tested and documented (`docs/multi-tenancy.md`: subdomains, custom domains, TLS, tenant administration via rake); billing removed
 

@@ -39,7 +39,7 @@ Astuto Evolution: community continuation of Astuto, a self-hosted customer feedb
 - `config/initializers/cookie_rotator.rb` keeps cookies signed with pre-7.0 SHA1 keys valid; it can go in 2027.
 - New ActiveJob queues (`queue_as`) must be added to `config/sidekiq.yml`, or Sidekiq never runs them.
 - The production image build generates API docs with `RAILS_ENV=test` without test gems installed: gems in the test group must not be auto-required (`require: false`).
-- Postgres ≥ 18 images store data under `/var/lib/postgresql/<major>/docker`; see `UPGRADING.md`.
+- Postgres ≥ 18 images store data under `/var/lib/postgresql/<major>/docker` and refuse to start next to data of another major version: one volume per major (`pgdata19`); upgrades via dump/restore, see `UPGRADING.md`.
 - Behind a reverse proxy, `X-Forwarded-Proto` must be set or OAuth callbacks use `http` (upstream #478).
 - OAuth `token_state` cookie: domain `.<BASE_URL host>` on subdomains (shared with `login.`, where default providers call back), host-only on custom domains; a callback without the cookie continues on the tenant's custom domain (#472).
 - Webhook bodies are Liquid templates that must render valid JSON; use the `escape_json` filter.

@@ -37,7 +37,7 @@ Issue numbers refer to `astuto/astuto`. See [roadmap.md](roadmap.md) for the pha
 - [x] Node 20 → 24 LTS in the Dockerfile (builder)
 - [x] Node 26 (builder, compose service, frontend CI); runtime image without Node at all (Debian's Node 20 was EOL and not needed)
 - [x] `yarn audit` without critical findings (old UI: 15 high, 17 moderate, 4 low; moot with its removal), verified via `bin/yarn-audit-critical`
-- [ ] **Urgent (PG 14 EOL 12.11.2026):** PostgreSQL 14.5 → 18 (#247): dev compose runs on `postgres:18-trixie` (fresh volume; the 19rc1 dev volume was discarded, dev data was scratch), guide in `UPGRADING.md` (dump/restore tested). Open: the GA of PG 19 is announced for **19.11.2026**, one week after PG 14's EOL. Then switch to `postgres:19-trixie` (same steps, see `UPGRADING.md`)
+- [x] PostgreSQL 14.5 → 19 (#247): compose (dev and CI) on `postgres:19-trixie` with the volume `pgdata19`; dump/restore 18 → 19 tested with the guide in `UPGRADING.md`. Learned on the way: the image refuses to start next to data of another major version (a new volume is required), and `pg_isready` answers too early on the first start (a temporary init server)
 - [x] Docker multi-arch build amd64 + arm64 with `docker/build-push-action` + QEMU (#399, #254, #475), running green in CI since 2.0.0-beta.1
 - [x] Dependabot: Bundler, npm (frontend; old UI only security updates), Docker, compose, Actions; minor/patch grouped. Enable "Dependabot security updates" in the repository settings
 

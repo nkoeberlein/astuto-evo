@@ -48,7 +48,7 @@ Astuto Evolution helps you collect, manage and prioritize feedback from your cus
 | | Astuto 1.x (archived) | Astuto Evolution 2.0 |
 |---|---|---|
 | Ruby / Rails | 3.0 / 6.1 (end of life) | 4.0 / 8.1 |
-| PostgreSQL | 14 (EOL 11/2026) | 18 (19 once it is released) |
+| PostgreSQL | 14 (EOL 11/2026) | 19 (18 works too) |
 | Docker image | `riggraz/astuto` (amd64) | `ghcr.io/nkoeberlein/astuto-evo` (amd64 + arm64) |
 | User interface | React 16, Bootstrap 4 | rebuilt: React 19, TypeScript, Tailwind, every page at `/` |
 | AI / MCP | – | MCP server, opt-in AI discussion summary |
