@@ -498,7 +498,7 @@ de:
       test_invitation_button: 'Testeinladung senden'
       test_invitation_help: 'Schickt eine Testeinladung an %{email}'
       test_invitation_success: 'Eine Testeinladung wurde an %{email} gesendet'
-      all: 'All'
+      all: 'Alle'
       pending: 'Offen'
       accepted: 'Angenommen'
       sent_at: 'Gesendet %{when}'

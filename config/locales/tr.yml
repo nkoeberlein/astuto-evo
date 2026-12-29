@@ -7,7 +7,7 @@ tr:
       url: 'Geçersiz URL'
     forms:
       auth:
-        email: 'Email'
+        email: 'E-posta'
         full_name: 'Tam adınız'
         password: 'Şifre'
         password_confirmation: 'Şifre tekrarı'
@@ -72,7 +72,7 @@ tr:
       cancel: 'İptal'
       create: 'Oluştur'
       update: 'Kaydet'
-      test: 'Test'
+      test: 'Test et'
       approve: 'Onayla'
       reject: 'Reddet'
       copy_to_clipboard: 'Kopyala'
@@ -125,7 +125,7 @@ tr:
       tags: 'Etikete göre filtrele'
     sort_by_box:
       title: 'Sıralama'
-      trending: 'Trending'
+      trending: 'Gündemde'
       newest: 'Yeni'
       most_voted: 'En çok oylanan'
       oldest: 'En eski'

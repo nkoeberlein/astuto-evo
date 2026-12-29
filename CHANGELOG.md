@@ -7,7 +7,7 @@ Issue numbers refer to the archived [astuto/astuto](https://github.com/astuto/as
 
 ### Changed
 - **PostgreSQL 19** is the tested version (`postgres:19-trixie` in `docker-compose.yml`, also in CI); 18 keeps working. Upgrading needs a dump and restore into a new volume, see UPGRADING.md. Development setups start with a fresh, seeded database in the new volume `pgdata19`; the old `pgdata` volume is left as it was.
-- Every locale has every key: the missing keys (~500 per language, mostly the new site settings, moderation, widget and changelog texts) are translated for `cs`, `de`, `el`, `es`, `fr`, `hi`, `it`, `nl`, `pl`, `pt`, `ru`, `sr`, `sv`, `tr`, `vi` and `zh-CN`, and **Japanese and Korean are enabled**. Fixing placeholder mismatches in older Devise translations on the way. Machine-translated as a base — native review through the translation platform is still welcome. Older texts that upstream had filled with English are still English in some languages (30–146 per language, in `cs` and `sr` also the Devise messages).
+- Every locale has every key: the missing keys (~500 per language, mostly the new site settings, moderation, widget and changelog texts) are translated for `cs`, `de`, `el`, `es`, `fr`, `hi`, `it`, `nl`, `pl`, `pt`, `ru`, `sr`, `sv`, `tr`, `vi` and `zh-CN`, and **Japanese and Korean are enabled**. Fixing placeholder mismatches in older Devise translations on the way. Machine-translated as a base — native review through the translation platform is still welcome. The older texts that upstream had filled with English (about 3,600, in `cs` and `sr` also all Devise messages) are translated too.
 - **Arabic and Hebrew**, the first right-to-left languages: the interface switches to right-to-left with them. Machine-translated as a base, like the other new texts.
 - The Rails framework strings (dates, numbers, plural forms) come from the `rails-i18n` gem instead of falling back to English.
 
@@ -20,6 +20,8 @@ Issue numbers refer to the archived [astuto/astuto](https://github.com/astuto/as
 - Japanese and Korean were missing from the language list in Site settings › General (they showed as `ja` and `ko`); the plural error message of Devise was still English in both.
 - Posts, comments, board names and changelog entries written in another script than the interface keep their own direction (an English title on an Arabic page no longer shows its "!" at the wrong end).
 - The post page showed an empty card in the sidebar to visitors who are not logged in.
+- Counts in Czech, Polish, Russian, Serbian and other languages with more than two plural forms use the right form ("3 pozvánky", not "3 pozvánek"): the frontend picks `few` and `many` forms.
+- Korean validation messages left out the field name.
 
 ## [2.0.0-beta.1] – 2026-10-30
 
