@@ -100,7 +100,7 @@ function EntryCard({ entry, canEdit }: { entry: ChangelogEntry; canEdit: boolean
           )}
         </div>
         <h2 id={`entry-${entry.id}-title`} className="text-lg font-semibold">
-          {entry.title}
+          <bdi>{entry.title}</bdi>
         </h2>
       </header>
       {entry.body && <Markdown>{entry.body}</Markdown>}
@@ -115,7 +115,7 @@ function EntryCard({ entry, canEdit }: { entry: ChangelogEntry; canEdit: boolean
                   params={{ postSlug: post.slug }}
                   className="text-primary hover:underline"
                 >
-                  {post.title}
+                  <bdi>{post.title}</bdi>
                 </Link>
               </li>
             ))}

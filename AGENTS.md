@@ -13,8 +13,8 @@ Astuto Evolution: community continuation of Astuto, a self-hosted customer feedb
 - `app/services/ai/client.rb` – opt-in AI provider (OpenAI-compatible, Ollama, Anthropic; needs `AI_PROVIDER` and `AI_MODEL`); used by `Api::App::V1::SummariesController`
 - `app/lib` – small helpers (`SafeUrl` for admin-entered link URLs, `SafeUrl.local_path?` for return targets after sign-in, `ApiToken` reads API keys for MCP and Rack::Attack, `PostSpamCheck` honeypot/fill-time checks, Liquid filters)
 - `app/jobs` – ActiveJob (`RunWebhook`, recap emails); backend is async or Sidekiq via `ACTIVE_JOB_BACKEND`
-- `config/locales` – i18n for backend and frontend (Crowdin); `en.yml` top-level keys plus `activerecord` and `devise` go to the frontend via `/api/app/v1/translations/:locale`
-- `spec/` – RSpec: models, policies, requests, API (rswag); about 630 examples. Browser tests are Playwright in `frontend/e2e`. Spec files must end in `_spec.rb`, or RSpec skips them
+- `config/locales` – i18n for backend and frontend (Crowdin); every enabled language needs every English key with the same placeholders (`spec/i18n/locale_completeness_spec.rb`); `en.yml` top-level keys plus `activerecord` and `devise` go to the frontend via `/api/app/v1/translations/:locale`
+- `spec/` – RSpec: models, policies, requests, API (rswag); about 850 examples. Browser tests are Playwright in `frontend/e2e`. Spec files must end in `_spec.rb`, or RSpec skips them
 
 ## Commands
 - Dev: `docker compose up` (app on :3000, override with `ASTUTO_PORT`; default admin `admin@example.com` / `password` in development; elsewhere a random password unless `ADMIN_PASSWORD` is set, see `DefaultAdminCredentials`)
@@ -30,7 +30,7 @@ Astuto Evolution: community continuation of Astuto, a self-hosted customer feedb
 - All configuration via ENV (SMTP `EMAIL_*`, `POSTGRES_*`, `BASE_URL`, `TRUSTED_PROXY`).
 - The DB is prepared on container start by `docker-entrypoint.sh` → `rake astuto:prepare_db` (schema + seeds when fresh, else migrations; Postgres advisory lock, so several containers can start at once). `docker-entrypoint-prod.sh` runs a passed command afterwards (worker: `bundle exec sidekiq`).
 - Probes `/health/live`, `/health/ready`, metrics `/metrics` (`METRICS_TOKEN`) are exempt from `RAILS_HOSTS` and `FORCE_SSL`; Helm chart in `deploy/helm/astuto-evolution` (CI: `helm.yml`).
-- v2 frontend is RTL-ready: use CSS logical properties only (`ms-`/`me-`, `ps-`/`pe-`, `start`/`end`), never `left`/`right` utilities.
+- v2 frontend is RTL-ready (Arabic, Hebrew): use CSS logical properties only (`ms-`/`me-`, `ps-`/`pe-`, `start`/`end`), never `left`/`right` utilities. User-written text gets its own direction: `<Markdown>` sets `dir="auto"`, titles and names go in `<bdi>`.
 - Keep the schema portable for the v3 TypeScript rewrite: no `serialize`/`store` columns (use `jsonb`), no polymorphic associations, no Active Storage, no Ruby-specific formats (Marshal) in the database.
 
 ## Gotchas

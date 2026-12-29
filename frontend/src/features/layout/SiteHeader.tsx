@@ -82,7 +82,7 @@ export function SiteHeader({ session, boards }: { session: Session; boards: Boar
                 className: 'bg-primary/10 text-primary font-semibold ring-1 ring-primary/20',
               }}
             >
-              {board.name}
+              <bdi>{board.name}</bdi>
             </Link>
           ))}
           {tenant.settings.customLinks.map((link) => (

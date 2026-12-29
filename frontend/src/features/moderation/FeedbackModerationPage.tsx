@@ -140,7 +140,7 @@ function QueueItem(props: {
             params={{ postSlug: post.slug }}
             className="font-medium underline-offset-4 hover:underline"
           >
-            {post.title}
+            <bdi>{post.title}</bdi>
           </Link>
           {text && <p className="break-words text-sm text-muted-foreground">{text}</p>}
           <p className="flex flex-wrap gap-x-2 text-xs text-muted-foreground">

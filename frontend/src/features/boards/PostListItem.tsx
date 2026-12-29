@@ -46,10 +46,12 @@ export function PostListItem(props: {
           className="font-medium hover:underline"
           {...(props.newTab ? { target: '_blank', rel: 'noopener' } : {})}
         >
-          {post.title}
+          <bdi>{post.title}</bdi>
         </Link>
         {post.description && (
-          <p className="line-clamp-2 text-sm text-muted-foreground">{excerpt(post.description)}</p>
+          <p className="line-clamp-2 text-sm text-muted-foreground">
+            <bdi>{excerpt(post.description)}</bdi>
+          </p>
         )}
         <div className="flex items-center gap-3 pt-1 text-xs text-muted-foreground">
           <StatusBadge status={props.status} />
