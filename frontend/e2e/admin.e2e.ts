@@ -67,6 +67,11 @@ test.describe('admin journey', () => {
   test('settings, moderation and profile pages load', async ({ page }) => {
     for (const [path, heading] of [
       ['/site_settings/general', 'General'],
+      ['/site_settings/header', 'Header and navigation'],
+      ['/site_settings/emails', 'Emails'],
+      ['/site_settings/board_display', 'Board display'],
+      ['/site_settings/access', 'Access and privacy'],
+      ['/site_settings/moderation', 'Moderation'],
       ['/site_settings/post_statuses', 'Statuses'],
       ['/site_settings/roadmap', 'Roadmap'],
       ['/site_settings/authentication', 'Authentication'],

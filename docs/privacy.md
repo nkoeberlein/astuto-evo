@@ -42,7 +42,7 @@ The frontend stores nothing in `localStorage`.
 
 | Recipient | When | What |
 |---|---|---|
-| Gravatar (Automattic) | while **Site settings › General › Show avatars from Gravatar** is on (default) | every visitor's browser loads pictures from gravatar.com with an MD5 hash of the author's email address. Switch it off to show initials instead |
+| Gravatar (Automattic) | while **Site settings › Access and privacy › Show avatars from Gravatar** is on (default) | every visitor's browser loads pictures from gravatar.com with an MD5 hash of the author's email address. Switch it off to show initials instead |
 | SMTP server | emails (confirmation, notifications, recaps, invitations) | recipient address and content |
 | OAuth providers (GitHub, Keycloak, ...) | sign-in through them | the provider learns that the person signs in here |
 | Webhook receivers | webhooks configured by admins | what the templates contain, e.g. post text and author name |

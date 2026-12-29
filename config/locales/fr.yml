@@ -202,6 +202,16 @@ fr:
       widget: 'Widget'
       webhooks: 'Webhooks'
       audit_log: 'Journal d''audit'
+      header: 'En-tête et navigation'
+      emails: 'E-mails'
+      board_display: 'Affichage des tableaux'
+      access: 'Accès et confidentialité'
+      moderation: 'Modération'
+      groups:
+        space: 'Espace de feedback'
+        feedback: 'Feedback'
+        access: 'Accès et sécurité'
+        integrations: 'Intégrations'
     info_box:
       up_to_date: 'Toutes les modifications ont été enregistrées'
       dirty: 'Modifications non enregistrées'

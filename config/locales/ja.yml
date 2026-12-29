@@ -202,6 +202,16 @@ ja:
       widget: 'ウィジェット'
       webhooks: 'Webhook'
       audit_log: '監査ログ'
+      header: 'ヘッダーとナビゲーション'
+      emails: 'メール'
+      board_display: 'ボードの表示'
+      access: 'アクセスとプライバシー'
+      moderation: 'モデレーション'
+      groups:
+        space: 'フィードバックスペース'
+        feedback: 'フィードバック'
+        access: 'アクセスとセキュリティ'
+        integrations: '連携'
     info_box:
       up_to_date: 'すべての変更を保存しました'
       dirty: '未保存の変更があります'

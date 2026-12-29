@@ -202,6 +202,16 @@ hi:
       widget: 'विजेट'
       webhooks: 'वेबहुक'
       audit_log: 'ऑडिट लॉग'
+      header: 'हेडर और नेविगेशन'
+      emails: 'ईमेल'
+      board_display: 'बोर्ड का प्रदर्शन'
+      access: 'पहुँच और गोपनीयता'
+      moderation: 'मॉडरेशन'
+      groups:
+        space: 'फ़ीडबैक स्पेस'
+        feedback: 'फ़ीडबैक'
+        access: 'पहुँच और सुरक्षा'
+        integrations: 'इंटीग्रेशन'
     info_box:
       up_to_date: 'सभी बदलाव सहेजे गए'
       dirty: 'बदलाव सहेजे नहीं गए'

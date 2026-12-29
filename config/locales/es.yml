@@ -202,6 +202,16 @@ es:
       widget: 'Widget'
       webhooks: 'Webhooks'
       audit_log: 'Registro de auditoría'
+      header: 'Cabecera y navegación'
+      emails: 'Correos'
+      board_display: 'Vista de tableros'
+      access: 'Acceso y privacidad'
+      moderation: 'Moderación'
+      groups:
+        space: 'Espacio de feedback'
+        feedback: 'Feedback'
+        access: 'Acceso y seguridad'
+        integrations: 'Integraciones'
     info_box:
       up_to_date: 'Se han guardado todos los cambios'
       dirty: 'No se han guardado los cambios'

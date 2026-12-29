@@ -1,5 +1,5 @@
 module Api::App::V1::SiteSettings
-  # Site settings › General › "Send test email" (admins). Sends at once and reports delivery
+  # Site settings › Emails › "Send test email" (admins). Sends at once and reports delivery
   # errors (e.g. SMTP authentication) even when EMAIL_RAISE_DELIVERY_ERRORS is false.
   class TestEmailsController < Api::App::BaseController
     before_action :require_admin

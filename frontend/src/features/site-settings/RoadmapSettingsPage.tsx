@@ -33,8 +33,8 @@ export function RoadmapSettingsPage() {
       {!session.tenant.settings.roadmapEnabled && (
         <p className="rounded-lg border border-dashed p-4 text-sm text-muted-foreground">
           {t('site_settings.general.roadmap_enabled_help')}{' '}
-          <Link to="/site_settings/general" className="text-primary underline">
-            {t('site_settings.menu.general')}
+          <Link to="/site_settings/header" className="text-primary underline">
+            {t('site_settings.menu.header')}
           </Link>
         </p>
       )}

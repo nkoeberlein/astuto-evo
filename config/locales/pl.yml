@@ -202,6 +202,16 @@ pl:
       widget: 'Widżet'
       webhooks: 'Webhooki'
       audit_log: 'Dziennik audytu'
+      header: 'Nagłówek i nawigacja'
+      emails: 'E-maile'
+      board_display: 'Wyświetlanie tablic'
+      access: 'Dostęp i prywatność'
+      moderation: 'Moderacja'
+      groups:
+        space: 'Przestrzeń opinii'
+        feedback: 'Opinie'
+        access: 'Dostęp i bezpieczeństwo'
+        integrations: 'Integracje'
     info_box:
       up_to_date: 'Wszystkie zmiany zapisane'
       dirty: 'Niezapisane zmiany'

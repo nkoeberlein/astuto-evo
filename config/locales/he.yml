@@ -363,6 +363,16 @@ he:
       invitations: 'הזמנות'
       audit_log: 'יומן ביקורת'
       appearance: 'מראה'
+      header: 'כותרת עליונה וניווט'
+      emails: 'אימיילים'
+      board_display: 'תצוגת לוחות'
+      access: 'גישה ופרטיות'
+      moderation: 'ניהול תוכן'
+      groups:
+        space: 'מרחב המשוב'
+        feedback: 'משוב'
+        access: 'גישה ואבטחה'
+        integrations: 'שילובים'
     info_box:
       up_to_date: 'כל השינויים נשמרו'
       dirty: 'השינויים לא נשמרו'

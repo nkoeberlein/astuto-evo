@@ -202,6 +202,16 @@ el:
       widget: 'Widget'
       webhooks: 'Webhooks'
       audit_log: 'Αρχείο ελέγχου'
+      header: 'Κεφαλίδα και πλοήγηση'
+      emails: 'Email'
+      board_display: 'Προβολή πινάκων'
+      access: 'Πρόσβαση και απόρρητο'
+      moderation: 'Συντονισμός'
+      groups:
+        space: 'Χώρος σχολίων'
+        feedback: 'Σχόλια'
+        access: 'Πρόσβαση και ασφάλεια'
+        integrations: 'Ενσωματώσεις'
     info_box:
       up_to_date: 'Όλες οι αλλαγές αποθηκεύτηκαν'
       dirty: 'Οι αλλαγές δεν αποθηκεύτηκαν'

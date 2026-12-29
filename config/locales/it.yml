@@ -202,6 +202,16 @@ it:
       widget: 'Widget'
       webhooks: 'Webhook'
       audit_log: 'Log di audit'
+      header: 'Menu in alto e navigazione'
+      emails: 'Email'
+      board_display: 'Visualizzazione bacheche'
+      access: 'Accesso e privacy'
+      moderation: 'Moderazione'
+      groups:
+        space: 'Spazio feedback'
+        feedback: 'Feedback'
+        access: 'Accesso e sicurezza'
+        integrations: 'Integrazioni'
     info_box:
       up_to_date: 'Tutte le modifiche sono state salvate'
       dirty: 'Modifiche non salvate'

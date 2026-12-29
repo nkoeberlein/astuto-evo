@@ -202,6 +202,16 @@ sv:
       widget: 'Widget'
       audit_log: 'Granskningslogg'
       webhooks: 'Webhooks'
+      header: 'Sidhuvud och navigering'
+      emails: 'Mejl'
+      board_display: 'Visning av tavlor'
+      access: 'Åtkomst och integritet'
+      moderation: 'Moderering'
+      groups:
+        space: 'Feedbackyta'
+        feedback: 'Feedback'
+        access: 'Åtkomst och säkerhet'
+        integrations: 'Integrationer'
     info_box:
       up_to_date: 'Alla ändringar sparade'
       dirty: 'Ändringar inte sparade'

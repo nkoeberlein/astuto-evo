@@ -363,6 +363,16 @@ en:
       invitations: 'Invitations'
       audit_log: 'Audit log'
       appearance: 'Appearance'
+      header: 'Header and navigation'
+      emails: 'Emails'
+      board_display: 'Board display'
+      access: 'Access and privacy'
+      moderation: 'Moderation'
+      groups:
+        space: 'Feedback space'
+        feedback: 'Feedback'
+        access: 'Access and security'
+        integrations: 'Integrations'
     info_box:
       up_to_date: 'All changes saved'
       dirty: 'Changes not saved'

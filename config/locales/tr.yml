@@ -204,6 +204,16 @@ tr:
       widget: 'Widget'
       webhooks: 'Webhooklar'
       audit_log: 'Denetim günlüğü'
+      header: 'Üstbilgi ve gezinme'
+      emails: 'E-postalar'
+      board_display: 'Pano görünümü'
+      access: 'Erişim ve gizlilik'
+      moderation: 'Moderasyon'
+      groups:
+        space: 'Geri bildirim alanı'
+        feedback: 'Geri bildirim'
+        access: 'Erişim ve güvenlik'
+        integrations: 'Entegrasyonlar'
     info_box:
       up_to_date: 'Tüm değişiklikler kaydedildi'
       dirty: 'Değişiklikler kaydedilmedi'

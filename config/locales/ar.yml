@@ -363,6 +363,16 @@ ar:
       invitations: 'الدعوات'
       audit_log: 'سجل التدقيق'
       appearance: 'المظهر'
+      header: 'الترويسة والتنقل'
+      emails: 'رسائل البريد الإلكتروني'
+      board_display: 'عرض اللوحات'
+      access: 'الوصول والخصوصية'
+      moderation: 'الإشراف'
+      groups:
+        space: 'مساحة الملاحظات'
+        feedback: 'الملاحظات'
+        access: 'الوصول والأمان'
+        integrations: 'التكاملات'
     info_box:
       up_to_date: 'تم حفظ كل التغييرات'
       dirty: 'التغييرات غير محفوظة'

@@ -42,7 +42,7 @@ export function FeedbackModerationPage({ tab }: { tab: ModerationTab }) {
               {t(`site_settings.general.feedback_approval_policy_${queue.feedbackApprovalPolicy}`)}
             </span>
             <Link
-              to="/site_settings/general"
+              to="/site_settings/moderation"
               className="flex items-center gap-1 text-primary underline-offset-4 hover:underline"
             >
               <Settings className="size-3.5" aria-hidden />

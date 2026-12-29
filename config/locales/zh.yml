@@ -202,6 +202,16 @@ zh-CN:
       widget: '小组件'
       webhooks: 'Webhook'
       audit_log: '审计日志'
+      header: '页眉和导航'
+      emails: '邮件'
+      board_display: '版块显示'
+      access: '访问与隐私'
+      moderation: '管理'
+      groups:
+        space: '反馈空间'
+        feedback: '反馈'
+        access: '访问与安全'
+        integrations: '集成'
     info_box:
       up_to_date: '已保存所有更改'
       dirty: '更改尚未保存'

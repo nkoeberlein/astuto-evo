@@ -8,12 +8,12 @@ that narrow this down, for example to "only people who bought my product" (upstr
 
 | Setting | Where | Effect |
 | --- | --- | --- |
-| Private feedback space | Site settings › General › Privacy | Only signed-in people see boards, posts and the roadmap; RSS, sitemap and search engines get nothing |
-| Anonymous feedback | Site settings › General › Moderation | Off: only signed-in people can post |
-| Feedback approval | Site settings › General › Moderation | Posts wait for a moderator: always, only anonymous ones, or anonymous ones plus the first posts of each account |
-| Approve new accounts | Site settings › General › Moderation | Sign-ups by email or OAuth wait until an admin approves them in Moderation › Users |
+| Private feedback space | Site settings › Access and privacy | Only signed-in people see boards, posts and the roadmap; RSS, sitemap and search engines get nothing |
+| Anonymous feedback | Site settings › Moderation | Off: only signed-in people can post |
+| Feedback approval | Site settings › Moderation | Posts wait for a moderator: always, only anonymous ones, or anonymous ones plus the first posts of each account |
+| Approve new accounts | Site settings › Access and privacy | Sign-ups by email or OAuth wait until an admin approves them in Moderation › Users |
 | Email registration | Site settings › Authentication | Anyone, no one, or only addresses from listed domains (e.g. `example.com`) |
-| Login only with OAuth | Site settings › General | Hides email login and registration; people sign in with an OAuth provider |
+| Login only with OAuth | Site settings › Access and privacy | Hides email login and registration; people sign in with an OAuth provider |
 | Invitations | Site settings › Invitations | Sends a sign-up link to listed addresses; invited people are active right away |
 | SAML / LDAP | Site settings › Authentication, see [sso.md](sso.md) | People sign in with their company account; *auto-create* off lets in only people who already have an account |
 | Widget sign-in | Site settings › Widget, see [widget.md](widget.md) | Your own app signs its users in (signed token); *Create an account for new visitors* off lets in only known accounts |

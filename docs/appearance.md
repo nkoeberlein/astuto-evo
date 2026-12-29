@@ -1,6 +1,6 @@
 # Appearance
 
-## Name, logo and links (Site settings › General)
+## Name, logo and links (Site settings › General, › Header and navigation, › Emails)
 
 | Setting | Effect |
 | --- | --- |

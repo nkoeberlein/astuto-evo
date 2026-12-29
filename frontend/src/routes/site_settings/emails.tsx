@@ -1,18 +1,18 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { boardsQuery } from '@/api/queries'
+import { generalSettingsQuery } from '@/api/queries'
 import { ErrorView } from '@/features/layout/ErrorView'
-import { BoardsSettingsPage } from '@/features/site-settings/BoardsSettingsPage'
+import { EmailsPage } from '@/features/site-settings/general/EmailsPage'
 import { requireAdmin } from '@/features/site-settings/route'
 import { SiteSettingsLayout } from '@/features/site-settings/SiteSettingsLayout'
 
-export const Route = createFileRoute('/site_settings/boards')({
+export const Route = createFileRoute('/site_settings/emails')({
   loader: async ({ context: { queryClient }, location }) => {
     await requireAdmin(queryClient, location)
-    await Promise.all([queryClient.ensureQueryData(boardsQuery)])
+    await queryClient.ensureQueryData(generalSettingsQuery)
   },
   component: () => (
     <SiteSettingsLayout>
-      <BoardsSettingsPage />
+      <EmailsPage />
     </SiteSettingsLayout>
   ),
   errorComponent: ({ error }) => <ErrorView error={error} />,

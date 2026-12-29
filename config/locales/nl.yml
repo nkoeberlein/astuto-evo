@@ -202,6 +202,16 @@ nl:
       widget: 'Widget'
       webhooks: 'Webhooks'
       audit_log: 'Auditlog'
+      header: 'Header en navigatie'
+      emails: 'E-mails'
+      board_display: 'Weergave van borden'
+      access: 'Toegang en privacy'
+      moderation: 'Moderatie'
+      groups:
+        space: 'Feedbackruimte'
+        feedback: 'Feedback'
+        access: 'Toegang en beveiliging'
+        integrations: 'Integraties'
     info_box:
       up_to_date: 'Alle wijzigingen opgeslagen'
       dirty: 'Wijzigingen niet opgeslagen'

@@ -1,18 +1,18 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { postStatusesQuery } from '@/api/queries'
+import { generalSettingsQuery } from '@/api/queries'
 import { ErrorView } from '@/features/layout/ErrorView'
-import { PostStatusesSettingsPage } from '@/features/site-settings/PostStatusesSettingsPage'
+import { BoardDisplayPage } from '@/features/site-settings/general/BoardDisplayPage'
 import { requireAdmin } from '@/features/site-settings/route'
 import { SiteSettingsLayout } from '@/features/site-settings/SiteSettingsLayout'
 
-export const Route = createFileRoute('/site_settings/post_statuses')({
+export const Route = createFileRoute('/site_settings/board_display')({
   loader: async ({ context: { queryClient }, location }) => {
     await requireAdmin(queryClient, location)
-    await Promise.all([queryClient.ensureQueryData(postStatusesQuery)])
+    await queryClient.ensureQueryData(generalSettingsQuery)
   },
   component: () => (
     <SiteSettingsLayout>
-      <PostStatusesSettingsPage />
+      <BoardDisplayPage />
     </SiteSettingsLayout>
   ),
   errorComponent: ({ error }) => <ErrorView error={error} />,

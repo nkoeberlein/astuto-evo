@@ -202,6 +202,16 @@ ru:
       widget: 'Виджет'
       webhooks: 'Webhook-и'
       audit_log: 'Журнал аудита'
+      header: 'Заголовок и навигация'
+      emails: 'Письма'
+      board_display: 'Отображение досок'
+      access: 'Доступ и конфиденциальность'
+      moderation: 'Модерация'
+      groups:
+        space: 'Пространство отзывов'
+        feedback: 'Отзывы'
+        access: 'Доступ и безопасность'
+        integrations: 'Интеграции'
     info_box:
       up_to_date: 'Все изменения сохранены'
       dirty: 'Не удалось сохранить изменения'

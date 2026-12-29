@@ -202,6 +202,16 @@ cs:
       widget: 'Widget'
       webhooks: 'Webhooky'
       audit_log: 'Auditní log'
+      header: 'Záhlaví a navigace'
+      emails: 'E-maily'
+      board_display: 'Zobrazení nástěnek'
+      access: 'Přístup a soukromí'
+      moderation: 'Moderování'
+      groups:
+        space: 'Prostor pro zpětnou vazbu'
+        feedback: 'Zpětná vazba'
+        access: 'Přístup a zabezpečení'
+        integrations: 'Integrace'
     info_box:
       up_to_date: 'Všechny změny uloženy'
       dirty: 'Neuložené změny'

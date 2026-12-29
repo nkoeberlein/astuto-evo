@@ -21,7 +21,7 @@ normally afterwards, with a code.
 
 ## For admins
 
-**Site settings › General › Require two-factor authentication for admins and moderators**: staff
+**Site settings › Access and privacy › Require two-factor authentication for admins and moderators**: staff
 without it see a notice and can neither moderate nor change settings (the app API answers 403)
 until they set it up in their profile. Normal users are not affected. Turning a user's 2FA off for
 them (lost phone, no backup codes) is not possible in the UI: delete and re-invite the account, or

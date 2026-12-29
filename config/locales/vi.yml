@@ -202,6 +202,16 @@ vi:
       widget: 'Tiện ích'
       webhooks: 'Webhook'
       audit_log: 'Nhật ký kiểm tra'
+      header: 'Đầu trang và điều hướng'
+      emails: 'Email'
+      board_display: 'Hiển thị bảng'
+      access: 'Truy cập và quyền riêng tư'
+      moderation: 'Kiểm duyệt'
+      groups:
+        space: 'Không gian phản hồi'
+        feedback: 'Phản hồi'
+        access: 'Truy cập và bảo mật'
+        integrations: 'Tích hợp'
     info_box:
       up_to_date: 'Tất cả thay đổi đã được lưu'
       dirty: 'Chưa lưu các thay đổi'
