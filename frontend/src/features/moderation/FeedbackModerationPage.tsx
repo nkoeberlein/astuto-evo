@@ -11,7 +11,7 @@ import { Button } from '@/components/ui/button'
 import { formatRelativeTime } from '@/lib/format'
 import { useI18n } from '@/lib/i18n'
 import { excerpt } from '@/lib/text'
-import { cn } from '@/lib/utils'
+import { cn, textLink } from '@/lib/utils'
 import { ModerationNav } from './ModerationNav'
 import { type ModerationTab, postsInTab } from './queue'
 
@@ -43,7 +43,7 @@ export function FeedbackModerationPage({ tab }: { tab: ModerationTab }) {
             </span>
             <Link
               to="/site_settings/moderation"
-              className="flex items-center gap-1 text-primary underline-offset-4 hover:underline"
+              className={cn('flex items-center gap-1', textLink)}
             >
               <Settings className="size-3.5" aria-hidden />
               {t('moderation.feedback.change_feedback_moderation_settings')}

@@ -7,6 +7,7 @@ import { FormError } from '@/components/FormError'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { useI18n } from '@/lib/i18n'
+import { cn, textLink } from '@/lib/utils'
 import { OAuthButtons } from './OAuthButtons'
 
 export function RegisterPage({
@@ -183,11 +184,7 @@ export function RegisterPage({
         )}
 
         <div className="mt-6 border-t border-border/70 pt-4 text-center text-sm">
-          <Link
-            to="/login"
-            search={{ redirect }}
-            className="font-medium text-primary hover:underline"
-          >
+          <Link to="/login" search={{ redirect }} className={cn('font-medium', textLink)}>
             {t('common.forms.auth.log_in')}
           </Link>
         </div>

@@ -213,7 +213,7 @@ en:
         show_vote_count: 'Show vote count to users'
         show_vote_button_in_board: 'Show vote buttons in board page'
         hide_unused_statuses_in_filter_by_status: 'Hide unused statuses in filter by status'
-        show_powered_by: 'Show "Powered by Astuto"'
+        show_powered_by: 'Show "Powered by Astuto Evolution"'
         root_board_id: 'Root page'
         logo_links_to: 'Logo links to'
         logo_custom_url: 'Logo custom URL'

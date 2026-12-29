@@ -213,7 +213,7 @@ ar:
         show_vote_count: 'عرض عدد الأصوات للمستخدمين'
         show_vote_button_in_board: 'عرض أزرار التصويت في صفحة اللوحة'
         hide_unused_statuses_in_filter_by_status: 'إخفاء الحالات غير المستخدمة في التصفية حسب الحالة'
-        show_powered_by: 'عرض "Powered by Astuto"'
+        show_powered_by: 'عرض "Powered by Astuto Evolution"'
         root_board_id: 'الصفحة الرئيسية'
         logo_links_to: 'يشير الشعار إلى'
         logo_custom_url: 'رابط مخصص للشعار'

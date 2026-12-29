@@ -139,7 +139,7 @@ zh-CN:
         show_vote_count: '对用户显示投票数'
         show_vote_button_in_board: '在版块页面显示投票按钮'
         hide_unused_statuses_in_filter_by_status: '在状态筛选中隐藏未使用的状态'
-        show_powered_by: '显示 "技术支持: Astuto"'
+        show_powered_by: '显示 "技术支持: Astuto Evolution"'
         root_board_id: '首页'
         logo_links_to: 'Logo 链接到'
         logo_custom_url: 'Logo 自定义链接'

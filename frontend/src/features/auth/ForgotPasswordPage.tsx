@@ -5,6 +5,7 @@ import { FormError } from '@/components/FormError'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { useI18n } from '@/lib/i18n'
+import { cn, textLink } from '@/lib/utils'
 
 export function ForgotPasswordPage() {
   const { t } = useI18n()
@@ -67,7 +68,7 @@ export function ForgotPasswordPage() {
         )}
 
         <div className="mt-6 border-t border-border/70 pt-4 text-center text-sm">
-          <Link to="/login" className="font-medium text-primary hover:underline">
+          <Link to="/login" className={cn('font-medium', textLink)}>
             {t('common.forms.auth.log_in')}
           </Link>
         </div>

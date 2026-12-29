@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button'
 import { Checkbox } from '@/components/ui/checkbox'
 import { Input } from '@/components/ui/input'
 import { useI18n } from '@/lib/i18n'
+import { cn, textLink } from '@/lib/utils'
 import { OAuthButtons } from './OAuthButtons'
 
 export function LoginPage({
@@ -113,10 +114,7 @@ export function LoginPage({
                   <label htmlFor={passwordId} className="block text-sm font-medium">
                     {t('common.forms.auth.password')}
                   </label>
-                  <Link
-                    to="/password/forgot"
-                    className="text-xs font-medium text-primary hover:underline"
-                  >
+                  <Link to="/password/forgot" className={cn('text-xs font-medium', textLink)}>
                     {t('common.forms.auth.forgot_password')}
                   </Link>
                 </div>
@@ -166,11 +164,7 @@ export function LoginPage({
         <div className="mt-6 space-y-2 border-t border-border/70 pt-4 text-center text-sm">
           {canRegister && (
             <p>
-              <Link
-                to="/register"
-                search={{ redirect }}
-                className="font-medium text-primary hover:underline"
-              >
+              <Link to="/register" search={{ redirect }} className={cn('font-medium', textLink)}>
                 {t('common.forms.auth.sign_up')}
               </Link>
             </p>

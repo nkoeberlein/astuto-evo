@@ -139,7 +139,7 @@ vi:
         show_vote_count: 'Hiển thị số phiếu bầu cho người dùng'
         show_vote_button_in_board: 'Hiển thị nút phiếu bầu trên trang bảng'
         hide_unused_statuses_in_filter_by_status: 'Ẩn các trạng thái không dùng trong bộ lọc trạng thái'
-        show_powered_by: '"Vận hành bởi Astuto" hiển thị'
+        show_powered_by: '"Vận hành bởi Astuto Evolution" hiển thị'
         root_board_id: 'Trang gốc'
         logo_links_to: 'Logo dẫn đến'
         logo_custom_url: 'URL tùy chỉnh của logo'

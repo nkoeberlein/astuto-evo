@@ -11,6 +11,7 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { useI18n } from '@/lib/i18n'
 import { isModerator } from '@/lib/roles'
+import { textLink } from '@/lib/utils'
 import { ChangelogEntryForm } from './ChangelogEntryForm'
 
 // Release notes; moderators write, publish and edit entries here
@@ -110,11 +111,7 @@ function EntryCard({ entry, canEdit }: { entry: ChangelogEntry; canEdit: boolean
           <ul className="flex flex-wrap gap-x-4 gap-y-1">
             {entry.posts.map((post) => (
               <li key={post.id}>
-                <Link
-                  to="/posts/$postSlug"
-                  params={{ postSlug: post.slug }}
-                  className="text-primary hover:underline"
-                >
+                <Link to="/posts/$postSlug" params={{ postSlug: post.slug }} className={textLink}>
                   <bdi>{post.title}</bdi>
                 </Link>
               </li>

@@ -139,7 +139,7 @@ tr:
         show_vote_count: 'Oy sayısını kullanıcılara göster'
         show_vote_button_in_board: 'Pano sayfasında oy düğmelerini göster'
         hide_unused_statuses_in_filter_by_status: 'Duruma göre filtrede kullanılmayan durumları gizle'
-        show_powered_by: '"Powered by Astuto" göster'
+        show_powered_by: '"Powered by Astuto Evolution" göster'
         root_board_id: 'Ana sayfa'
         logo_links_to: 'Logonun bağlantısı'
         logo_custom_url: 'Logo özel URL''si'

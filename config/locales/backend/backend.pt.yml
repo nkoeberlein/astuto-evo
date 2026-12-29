@@ -139,7 +139,7 @@ pt:
         show_vote_count: 'Mostrar contagem de votos aos usuários'
         show_vote_button_in_board: 'Mostrar botões de voto na página do quadro'
         hide_unused_statuses_in_filter_by_status: 'Ocultar status não usados no filtro por status'
-        show_powered_by: 'Mostrar "Desenvolvido por Astuto"'
+        show_powered_by: 'Mostrar "Desenvolvido por Astuto Evolution"'
         root_board_id: 'Página principal'
         logo_links_to: 'O logo leva a'
         logo_custom_url: 'URL personalizada do logo'

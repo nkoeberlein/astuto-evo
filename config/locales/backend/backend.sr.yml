@@ -146,7 +146,7 @@ sr:
         show_vote_count: 'Prikaži korisnicima broj glasova'
         show_vote_button_in_board: 'Prikaži dugmad za glasanje na stranici table'
         hide_unused_statuses_in_filter_by_status: 'Sakrij nekorišćene statuse u filteru po statusu'
-        show_powered_by: 'Prikaži "Powered by Astuto"'
+        show_powered_by: 'Prikaži "Powered by Astuto Evolution"'
         root_board_id: 'Početna stranica'
         logo_links_to: 'Logo vodi na'
         logo_custom_url: 'Sopstveni URL loga'

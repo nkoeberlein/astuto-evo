@@ -139,7 +139,7 @@ it:
         show_vote_count: 'Mostra numero voti agli utenti'
         show_vote_button_in_board: 'Mostra pulsanti voto nella pagina bacheca'
         hide_unused_statuses_in_filter_by_status: 'Nascondi gli stati inutilizzati nel filtro per stato'
-        show_powered_by: 'Mostra "Powered by Astuto"'
+        show_powered_by: 'Mostra "Powered by Astuto Evolution"'
         root_board_id: 'Pagina principale'
         logo_links_to: 'Link del logo a'
         logo_custom_url: 'URL personalizzato del logo'

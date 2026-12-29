@@ -28,6 +28,7 @@ import { Textarea } from '@/components/ui/textarea'
 import { formatRelativeTime } from '@/lib/format'
 import { useI18n } from '@/lib/i18n'
 import { isModerator } from '@/lib/roles'
+import { textLink } from '@/lib/utils'
 import { AiSuggestion } from './AiSuggestion'
 import { AiSummary } from './AiSummary'
 import { PostTranslation } from './AiTranslation'
@@ -176,7 +177,7 @@ export function PostPage({ postSlug }: { postSlug: string }) {
                   <bdi>{post.title}</bdi>
                 </h1>
                 <div className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground">
-                  <StatusBadge status={status} />
+                  <StatusBadge status={status} className="text-sm" />
                   {post.author ? (
                     <span className="flex items-center gap-2">
                       <UserAvatar
@@ -207,11 +208,7 @@ export function PostPage({ postSlug }: { postSlug: string }) {
                     {post.changelogEntries.map((entry, index) => (
                       <span key={entry.id}>
                         {index > 0 && ' · '}
-                        <Link
-                          to="/changelog"
-                          hash={`entry-${entry.id}`}
-                          className="text-primary hover:underline"
-                        >
+                        <Link to="/changelog" hash={`entry-${entry.id}`} className={textLink}>
                           {entry.title}
                         </Link>
                       </span>
@@ -306,10 +303,10 @@ export function PostPage({ postSlug }: { postSlug: string }) {
         {canModerate && (
           <section
             aria-label={t('header.menu.moderation')}
-            className="space-y-3 rounded-xl border border-primary/20 bg-card p-4 shadow-2xs"
+            className="space-y-3 rounded-xl border bg-card p-4 shadow-2xs"
           >
             <div className="flex items-center gap-2 text-sm font-semibold">
-              <ShieldCheck className="size-4 text-primary" aria-hidden />
+              <ShieldCheck className="size-4 text-muted-foreground" aria-hidden />
               <span>{t('header.menu.moderation')}</span>
             </div>
 

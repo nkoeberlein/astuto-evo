@@ -139,7 +139,7 @@ fr:
         show_vote_count: 'Afficher le nombre de votes aux utilisateurs'
         show_vote_button_in_board: 'Afficher les boutons de vote sur le panneau principal'
         hide_unused_statuses_in_filter_by_status: 'Masquer les statuts inutilisés dans le filtre par statut'
-        show_powered_by: 'Afficher "Powered by Astuto"'
+        show_powered_by: 'Afficher "Powered by Astuto Evolution"'
         root_board_id: 'Page racine'
         logo_links_to: 'Le logo mène à'
         logo_custom_url: 'URL personnalisée du logo'

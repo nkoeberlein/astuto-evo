@@ -139,7 +139,7 @@ ja:
         show_vote_count: 'ユーザーに投票数を表示'
         show_vote_button_in_board: 'ボードページに投票ボタンを表示'
         hide_unused_statuses_in_filter_by_status: 'ステータス絞り込みで未使用のステータスを隠す'
-        show_powered_by: '「Powered by Astuto」を表示'
+        show_powered_by: '「Powered by Astuto Evolution」を表示'
         root_board_id: 'トップページ'
         logo_links_to: 'ロゴのリンク先'
         logo_custom_url: 'ロゴのカスタム URL'

@@ -153,7 +153,7 @@ ru:
         show_vote_count: 'Показать количество голосов пользователям'
         show_vote_button_in_board: 'Показывать кнопки голосования на странице доски'
         hide_unused_statuses_in_filter_by_status: 'Скрывать неиспользуемые статусы в фильтре по статусу'
-        show_powered_by: 'Показывать "Работает на Astuto"'
+        show_powered_by: 'Показывать "Работает на Astuto Evolution"'
         root_board_id: 'Главная страница'
         logo_links_to: 'Логотип ведёт на'
         logo_custom_url: 'Собственный URL логотипа'

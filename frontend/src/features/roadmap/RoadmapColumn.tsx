@@ -1,6 +1,7 @@
 import { Link } from '@tanstack/react-router'
 import { ChevronUp, MessageSquare } from 'lucide-react'
 import type { Board, RoadmapColumn as RoadmapColumnData, RoadmapPost } from '@/api/client'
+import { StatusDot } from '@/features/posts/StatusBadge'
 import { useI18n } from '@/lib/i18n'
 import { cn } from '@/lib/utils'
 
@@ -13,7 +14,7 @@ type Props = {
   openPostsInNewTab?: boolean
 }
 
-// One status of the roadmap with its posts, top border in the status color
+// One status of the roadmap with its posts, the status color as a dot in front of the name
 export function RoadmapColumn({
   column,
   boardById,
@@ -27,16 +28,14 @@ export function RoadmapColumn({
   return (
     <section
       aria-labelledby={headingId}
-      className="flex w-72 shrink-0 snap-start flex-col rounded-xl border border-t-4 bg-muted/40 shadow-2xs md:w-auto md:min-w-64 md:flex-1"
-      style={{ borderTopColor: column.status.color }}
+      className="flex w-72 shrink-0 snap-start flex-col rounded-xl border bg-muted/40 md:w-auto md:min-w-64 md:flex-1"
     >
       <header className="flex items-center justify-between gap-2 px-3 py-2.5">
-        <h2 id={headingId} className="truncate text-sm font-semibold">
-          {column.status.name}
+        <h2 id={headingId} className="flex min-w-0 items-center gap-2 text-sm font-semibold">
+          <StatusDot color={column.status.color} />
+          <span className="truncate">{column.status.name}</span>
         </h2>
-        <span className="rounded-full bg-background px-2 py-0.5 text-xs text-muted-foreground tabular-nums">
-          {column.postsCount}
-        </span>
+        <span className="text-xs text-muted-foreground tabular-nums">{column.postsCount}</span>
       </header>
 
       {column.posts.length === 0 ? (

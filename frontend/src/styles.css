@@ -1,7 +1,8 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
-/* Theme tokens (shadcn/ui). Dark mode follows the operating system. */
+/* Theme tokens (shadcn/ui). Dark mode follows the operating system. The surfaces stay close to
+   neutral grey with a hint of warmth; the orange accent marks actions, the selection and own votes. */
 :root {
   --radius: 0.75rem;
   --background: oklch(0.99 0.002 75);
@@ -26,19 +27,19 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: oklch(0.15 0.015 70);
+    --background: oklch(0.155 0.004 70);
     --foreground: oklch(0.985 0 0);
-    --card: oklch(0.195 0.015 70);
+    --card: oklch(0.195 0.004 70);
     --card-foreground: oklch(0.985 0 0);
-    --popover: oklch(0.195 0.015 70);
+    --popover: oklch(0.195 0.004 70);
     --popover-foreground: oklch(0.985 0 0);
     --primary: oklch(0.72 0.17 46);
-    --primary-foreground: oklch(0.15 0.015 70);
-    --secondary: oklch(0.26 0.015 70);
+    --primary-foreground: oklch(0.155 0.004 70);
+    --secondary: oklch(0.26 0.005 70);
     --secondary-foreground: oklch(0.985 0 0);
-    --muted: oklch(0.26 0.015 70);
-    --muted-foreground: oklch(0.71 0.015 70);
-    --accent: oklch(0.26 0.02 46);
+    --muted: oklch(0.26 0.005 70);
+    --muted-foreground: oklch(0.71 0.008 70);
+    --accent: oklch(0.26 0.008 60);
     --accent-foreground: oklch(0.985 0 0);
     --destructive: oklch(0.704 0.191 22.216);
     --border: oklch(1 0 0 / 12%);

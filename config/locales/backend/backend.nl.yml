@@ -139,7 +139,7 @@ nl:
         show_vote_count: 'Aantal stemmen aan gebruikers tonen'
         show_vote_button_in_board: 'Stemknoppen op de bordpagina tonen'
         hide_unused_statuses_in_filter_by_status: 'Ongebruikte statussen verbergen in het filter op status'
-        show_powered_by: '"Powered by Astuto" tonen'
+        show_powered_by: '"Powered by Astuto Evolution" tonen'
         root_board_id: 'Startpagina'
         logo_links_to: 'Logo linkt naar'
         logo_custom_url: 'Eigen URL voor het logo'

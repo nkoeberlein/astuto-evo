@@ -153,7 +153,7 @@ cs:
         show_vote_count: 'Zobrazit uživatelům počet hlasů'
         show_vote_button_in_board: 'Zobrazit tlačítka hlasování na stránce nástěnky'
         hide_unused_statuses_in_filter_by_status: 'Skrýt nepoužité stavy ve filtru podle stavu'
-        show_powered_by: 'Zobrazit "Powered by Astuto"'
+        show_powered_by: 'Zobrazit "Powered by Astuto Evolution"'
         root_board_id: 'Úvodní stránka'
         logo_links_to: 'Logo odkazuje na'
         logo_custom_url: 'Vlastní URL loga'

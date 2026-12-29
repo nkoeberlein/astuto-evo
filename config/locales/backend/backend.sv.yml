@@ -139,7 +139,7 @@ sv:
         show_vote_count: 'Visa antal röster för användare'
         show_vote_button_in_board: 'Visa röstknappar på tavlans sida'
         hide_unused_statuses_in_filter_by_status: 'Dölj oanvända statusar i filtret efter status'
-        show_powered_by: 'Visa "Powered by Astuto"'
+        show_powered_by: 'Visa "Powered by Astuto Evolution"'
         root_board_id: 'Startsida'
         logo_links_to: 'Logotypen länkar till'
         logo_custom_url: 'Egen URL för logotypen'

@@ -1,15 +1,30 @@
 import type { PostStatus } from '@/api/client'
-import { Badge } from '@/components/ui/badge'
-import { readableTextColor } from '@/lib/format'
+import { cn } from '@/lib/utils'
 
-export function StatusBadge({ status }: { status: PostStatus | undefined }) {
+// Status as a colored dot with its name: the same everywhere (lists, post, roadmap, filters)
+export function StatusBadge({
+  status,
+  className,
+}: {
+  status: PostStatus | undefined
+  className?: string
+}) {
   if (!status) return null
   return (
-    <Badge
-      className="border-transparent"
-      style={{ backgroundColor: status.color, color: readableTextColor(status.color) }}
+    <span
+      className={cn(
+        'inline-flex items-center gap-1.5 text-xs font-medium whitespace-nowrap text-foreground',
+        className,
+      )}
     >
+      <StatusDot color={status.color} />
       {status.name}
-    </Badge>
+    </span>
+  )
+}
+
+export function StatusDot({ color }: { color: string }) {
+  return (
+    <span className="size-2 shrink-0 rounded-full" style={{ backgroundColor: color }} aria-hidden />
   )
 }

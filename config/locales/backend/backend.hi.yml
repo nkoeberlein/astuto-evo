@@ -139,7 +139,7 @@ hi:
         show_vote_count: 'उपयोगकर्ताओं को वोट संख्या दिखाएँ'
         show_vote_button_in_board: 'बोर्ड पृष्ठ पर वोट बटन दिखाएँ'
         hide_unused_statuses_in_filter_by_status: 'स्थिति फ़िल्टर में अप्रयुक्त स्थितियाँ छिपाएँ'
-        show_powered_by: '"Powered by Astuto" दिखाएँ'
+        show_powered_by: '"Powered by Astuto Evolution" दिखाएँ'
         root_board_id: 'मुख्य पृष्ठ'
         logo_links_to: 'लोगो का लिंक'
         logo_custom_url: 'लोगो का कस्टम URL'

@@ -6,6 +6,7 @@ import { FilterChip } from '@/components/FilterChip'
 import { Button } from '@/components/ui/button'
 import { formatRelativeTime } from '@/lib/format'
 import { useI18n } from '@/lib/i18n'
+import { cn, textLink } from '@/lib/utils'
 import { auditValue, translatedOr } from './audit'
 
 // Site settings › Audit log: who changed what in moderation and settings (admins)
@@ -76,7 +77,7 @@ function AuditEntry({ event }: { event: AuditEvent }) {
         <span>{action}</span>
         {event.subjectLabel &&
           (event.subjectPath ? (
-            <a href={event.subjectPath} className="font-medium text-primary hover:underline">
+            <a href={event.subjectPath} className={cn('font-medium', textLink)}>
               {event.subjectLabel}
             </a>
           ) : (

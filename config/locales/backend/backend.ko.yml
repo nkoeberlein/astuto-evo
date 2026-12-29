@@ -139,7 +139,7 @@ ko:
         show_vote_count: '사용자에게 투표 수 표시'
         show_vote_button_in_board: '보드 페이지에 투표 버튼 표시'
         hide_unused_statuses_in_filter_by_status: '상태 필터에서 사용하지 않는 상태 숨기기'
-        show_powered_by: '"Powered by Astuto" 표시'
+        show_powered_by: '"Powered by Astuto Evolution" 표시'
         root_board_id: '첫 페이지'
         logo_links_to: '로고 링크 대상'
         logo_custom_url: '로고 사용자 지정 URL'

@@ -139,7 +139,7 @@ el:
         show_vote_count: 'Εμφάνιση πλήθους ψήφων στους χρήστες'
         show_vote_button_in_board: 'Εμφάνιση κουμπιών ψήφου στη σελίδα πίνακα'
         hide_unused_statuses_in_filter_by_status: 'Απόκρυψη αχρησιμοποίητων καταστάσεων στο φίλτρο κατάστασης'
-        show_powered_by: 'Εμφάνιση "Powered by Astuto"'
+        show_powered_by: 'Εμφάνιση "Powered by Astuto Evolution"'
         root_board_id: 'Αρχική σελίδα'
         logo_links_to: 'Το λογότυπο οδηγεί σε'
         logo_custom_url: 'Προσαρμοσμένο URL λογοτύπου'

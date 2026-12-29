@@ -213,7 +213,7 @@ he:
         show_vote_count: 'הצגת מספר ההצבעות למשתמשים'
         show_vote_button_in_board: 'הצגת כפתורי הצבעה בדף הלוח'
         hide_unused_statuses_in_filter_by_status: 'הסתרת סטטוסים שלא בשימוש בסינון לפי סטטוס'
-        show_powered_by: 'הצגת "Powered by Astuto"'
+        show_powered_by: 'הצגת "Powered by Astuto Evolution"'
         root_board_id: 'דף הבית'
         logo_links_to: 'הלוגו מקשר אל'
         logo_custom_url: 'כתובת מותאמת אישית ללוגו'
